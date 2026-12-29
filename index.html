@@ -6,1201 +6,811 @@
   <title>CREDO | 共に挑み、まだ見ぬ景色へ導く。</title>
   <meta name="description" content="目先の利益ではなく、揺るぎない信頼を積み重ねる。キャリア・不動産・美容を通じて、あなたの挑戦に寄り添い、人生の基準をワンランク上のステージへと引き上げるライフパートナー。">
 
-  <!-- Favicon: CREDO Brand Symbol Mark (No Text) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 220 220'%3E%3Cdefs%3E%3ClinearGradient id='n' x1='0%25' y1='0%25' x2='100%25' y2='100%25'%3E%3Cstop offset='0%25' stop-color='%23162B4E'/%3E%3Cstop offset='100%25' stop-color='%230B1830'/%3E%3C/linearGradient%3E%3ClinearGradient id='g' x1='0%25' y1='100%25' x2='100%25' y2='0%25'%3E%3Cstop offset='0%25' stop-color='%23B38E4C'/%3E%3Cstop offset='52%25' stop-color='%23C9A96E'/%3E%3Cstop offset='100%25' stop-color='%23DFC48B'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath d='M154 70C138 56 116 51 94 56C54 64 31 102 39 140C41 149 46 156 54 157C86 157 128 128 164 81C130 116 92 135 66 132C62 121 64 103 75 89C90 71 116 66 138 77Z' fill='url(%23n)' stroke='%23DFC48B' stroke-opacity='0.55' stroke-width='1.4'/%3E%3Cpath d='M65 130C60 106 72 78 96 63C109 55 123 53 135 55C119 54 102 60 88 73C72 88 65 110 65 130Z' fill='url(%23g)'/%3E%3Cpath d='M45 162C56 182 72 197 92 204C83 190 88 176 105 162C130 142 156 112 178 72C152 108 117 142 84 156C69 162 56 164 45 162Z' fill='url(%23g)'/%3E%3Cpath d='M178 72C158 118 134 153 108 172C96 181 95 193 106 202C122 212 149 208 168 193C173 189 178 184 182 178C163 193 138 195 122 187C116 184 116 177 123 170C147 148 166 114 178 72Z' fill='url(%23g)'/%3E%3Cpath d='M123 177C137 175 151 167 161 155L183 173C169 187 145 192 126 184C121 182 120 178 123 177Z' fill='url(%23n)' stroke='%23DFC48B' stroke-opacity='0.55' stroke-width='1.4'/%3E%3Cpolygon points='185,18 189,45 204,33 192,48 216,52 192,56 204,71 189,59 185,84 181,59 166,71 178,56 156,52 178,48 166,33 181,45' fill='url(%23g)'/%3E%3C/svg%3E">
 
-  <!-- Google Fonts (with graceful system fallbacks) -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Shippori+Mincho:wght@400;500;600&family=Zen+Kaku+Gothic+New:wght@300;400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Zen+Kaku+Gothic+Antique:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&family=Zen+Old+Mincho:wght@500;600;700&display=swap" rel="stylesheet">
 
   <style>
-    /* =====================================================================
-       1. RESET & DESIGN TOKENS
-    ===================================================================== */
-    *, *::before, *::after {
-      box-sizing: border-box;
-    }
+    *, *::before, *::after { box-sizing: border-box; }
 
     :root {
-      --bg-base: #081224;
-      --bg-sub: #0D1B33;
-      --bg-deep: #050B16;
-      --gold: #C9A96E;
-      --gold-light: #E5CCA0;
-      --line-gold: rgba(201, 169, 110, 0.24);
-      --line-gold-strong: rgba(201, 169, 110, 0.48);
-      --text-main: #F4F1EA;
-      --text-nav: #EAE4D7;
-      --text-body: #C2C9D6;
-      --text-muted: #8490A5;
+      --paper: #F5F1E9;
+      --paper-warm: #ECE5D8;
+      --white: #FBF9F4;
+      --ink: #121D31;
+      --ink-2: #36425A;
+      --muted: #5F6878;
+      --navy: #0D1729;
+      --navy-2: #17253E;
+      --brass: #8A6A34;
+      --brass-soft: #D6BA84;
+      --gold-line: rgba(214, 186, 132, 0.38);
+      --line: rgba(18, 29, 49, 0.12);
+      --line-strong: rgba(18, 29, 49, 0.26);
+      --on-navy: #F6F1E7;
+      --on-navy-2: #C8CEDA;
+      --line-navy: rgba(214, 186, 132, 0.2);
+      --navy-field: radial-gradient(120% 90% at 85% 0%, #1C2C48 0%, #0F1A2E 48%, #0A1220 100%);
 
-      --font-mincho: "Shippori Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
-      --font-en: "Cormorant Garamond", "Times New Roman", Georgia, serif;
-      --font-gothic: "Zen Kaku Gothic New", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      --font-head: "Zen Old Mincho", "Yu Mincho", "Hiragino Mincho ProN", serif;
+      --font-body: "Zen Kaku Gothic Antique", "Hiragino Kaku Gothic ProN", "Yu Gothic", sans-serif;
+      --font-latin: "Newsreader", Georgia, serif;
 
-      --header-h: 82px;
-      --container-max: 1220px;
-      --ease-editorial: cubic-bezier(0.22, 1, 0.36, 1);
+      --header-h: 80px;
+      --wrap: 1160px;
+      --gutter: clamp(22px, 5vw, 56px);
+      --ease: cubic-bezier(0.25, 0.8, 0.25, 1);
     }
 
     html, body {
       margin: 0;
       padding: 0;
-      background-color: #081224;
-      color: #F4F1EA;
-      font-family: var(--font-gothic);
-      font-weight: 400;
-      line-height: 2.0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.9;
       letter-spacing: 0.04em;
       -webkit-font-smoothing: antialiased;
-      -moz-osx-font-smoothing: grayscale;
       overflow-x: hidden;
-      min-height: 100vh;
     }
 
-    h1, h2, h3, h4, p, ul, ol, dl, dt, dd, figure, blockquote {
-      margin: 0;
-      padding: 0;
-    }
+    h1, h2, h3, p, ul, ol, dl, dt, dd, figure, blockquote { margin: 0; padding: 0; }
+    ul, ol { list-style: none; }
+    a { color: inherit; text-decoration: none; }
+    button, input, select, textarea { font-family: inherit; color: inherit; }
+    button { background: none; border: 0; padding: 0; cursor: pointer; }
+    :focus-visible { outline: 2px solid var(--brass); outline-offset: 3px; }
+    ::selection { background: var(--ink); color: var(--paper); }
 
-    ul, ol {
-      list-style: none;
-    }
-
-    a {
-      color: inherit;
-      text-decoration: none;
-    }
-
-    button, input, select, textarea {
-      font-family: inherit;
-      color: inherit;
-    }
-
-    button {
-      background: transparent;
-      border: none;
-      cursor: pointer;
-      padding: 0;
-    }
-
-    ::selection {
-      background-color: #C9A96E;
-      color: #050B16;
-    }
-
-    /* Custom Scrollbar */
-    ::-webkit-scrollbar {
-      width: 5px;
-    }
-    ::-webkit-scrollbar-track {
-      background: #050B16;
-    }
-    ::-webkit-scrollbar-thumb {
-      background: rgba(201, 169, 110, 0.35);
-    }
-
-    /* =====================================================================
-       2. TYPOGRAPHY & LAYOUT UTILITIES
-    ===================================================================== */
     .container {
       width: 100%;
-      max-width: var(--container-max);
+      max-width: var(--wrap);
       margin-inline: auto;
-      padding-inline: clamp(20px, 5vw, 64px);
+      padding-inline: var(--gutter);
     }
 
-    .font-mincho {
-      font-family: var(--font-mincho);
-      font-feature-settings: "palt" 1;
-    }
+    .latin { font-family: var(--font-latin); letter-spacing: 0.01em; }
 
-    .font-en {
-      font-family: var(--font-en);
-    }
-
-    .eyebrow {
-      font-family: var(--font-en);
-      font-size: 0.75rem;
-      letter-spacing: 0.24em;
-      text-transform: uppercase;
-      color: #C9A96E;
-      display: inline-block;
-    }
-
-    .writing-vertical {
-      writing-mode: vertical-rl;
-      text-orientation: mixed;
-    }
-
-    .hairline-t { border-top: 1px solid var(--line-gold); }
-    .hairline-b { border-bottom: 1px solid var(--line-gold); }
-    .hairline-all { border: 1px solid var(--line-gold); }
-
-    .section {
-      padding-block: clamp(72px, 10vw, 132px);
-    }
-    .bg-base { background-color: #081224; }
-    .bg-sub { background-color: #0D1B33; }
-    .bg-deep { background-color: #050B16; }
-
-    .section-heading {
-      font-family: var(--font-mincho);
-      font-size: clamp(1.55rem, 2.8vw, 2.35rem);
-      font-weight: 400;
-      line-height: 1.55;
-      letter-spacing: 0.05em;
-      color: #F4F1EA;
-    }
-
-    .body-copy {
-      font-size: 0.94rem;
-      line-height: 2.1;
-      color: #C2C9D6;
-    }
-    .body-copy p + p {
-      margin-top: 22px;
-    }
-
-    /* Two-column editorial split */
-    .split-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 36px;
-    }
-    @media (min-width: 960px) {
-      .split-grid {
-        grid-template-columns: 4fr 8fr;
-        gap: 56px;
-      }
-    }
-
-    .sticky-col {
-      position: static;
-    }
-    @media (min-width: 960px) {
-      .sticky-col {
-        position: sticky;
-        top: 112px;
-        align-self: start;
-      }
-    }
-
-    /* =====================================================================
-       3. PAGE VISIBILITY & SCROLL REVEAL (GUARANTEED VISIBLE)
-    ===================================================================== */
-    main {
-      padding-top: var(--header-h);
-      background-color: #081224;
-    }
-
-    .page {
-      display: none;
-    }
-    .page.is-active {
-      display: block;
-    }
-
-    /* Scroll reveal: subtle fade-up, never applied to Hero */
-    .reveal {
-      opacity: 0;
-      transform: translateY(18px);
-      transition: opacity 0.8s var(--ease-editorial), transform 0.8s var(--ease-editorial);
-    }
-    .reveal.is-visible {
-      opacity: 1;
-      transform: translateY(0);
-    }
-
-    /* =====================================================================
-       4. PAGE TRANSITION CURTAIN (INITIAL: COMPLETELY HIDDEN)
-    ===================================================================== */
-    .transition-curtain {
-      position: fixed;
-      inset: 0;
-      z-index: 200;
-      background-color: #050B16;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      opacity: 0;
-      visibility: hidden;
-      pointer-events: none;
-      transition: opacity 0.36s var(--ease-editorial), visibility 0.36s var(--ease-editorial);
-    }
-    .transition-curtain::before {
-      content: "";
-      position: absolute;
-      top: 0;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background-color: #C9A96E;
-    }
-    .transition-curtain.is-active {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: all;
-    }
-    .curtain-mark {
-      width: 66px;
-      height: 66px;
-      transform: scale(0.94);
-      transition: transform 0.4s var(--ease-editorial);
-    }
-    .transition-curtain.is-active .curtain-mark {
-      transform: scale(1);
-    }
-
-    /* =====================================================================
-       5. BUTTONS & MICRO-INTERACTIONS
-    ===================================================================== */
-    .arrow-box {
-      position: relative;
-      width: 18px;
-      height: 14px;
-      overflow: hidden;
+    .label {
       display: inline-flex;
       align-items: center;
-      justify-content: center;
+      gap: 10px;
+      font-family: var(--font-head);
+      font-size: 0.95rem;
+      font-weight: 600;
+      letter-spacing: 0.14em;
+      color: var(--brass);
+    }
+    .label::before {
+      content: "";
+      width: 28px;
+      height: 1px;
+      background: currentColor;
       flex-shrink: 0;
     }
-    .arrow-box svg {
-      position: absolute;
-      width: 16px;
-      height: 16px;
-      transition: transform 0.42s var(--ease-editorial);
-    }
-    .arrow-box .arrow-1 { transform: translateX(0); }
-    .arrow-box .arrow-2 { transform: translateX(-22px); }
 
-    a:hover .arrow-box .arrow-1,
-    button:hover .arrow-box .arrow-1 {
-      transform: translateX(22px);
+    .h2 {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.6rem, 2.7vw, 2.25rem);
+      line-height: 1.6;
+      letter-spacing: 0.07em;
+      font-feature-settings: "palt" 1;
+      color: var(--ink);
     }
-    a:hover .arrow-box .arrow-2,
-    button:hover .arrow-box .arrow-2 {
-      transform: translateX(0);
+    .label + .h2 { margin-top: 14px; }
+
+    .copy {
+      font-size: 1rem;
+      line-height: 2;
+      color: var(--ink-2);
+      max-width: 40em;
+    }
+    .copy p + p { margin-top: 1.25em; }
+
+    .section { padding-block: clamp(80px, 10vw, 136px); }
+    .tone-warm { background: var(--paper-warm); }
+    .tone-white { background: var(--white); }
+    .tone-navy { background: var(--navy-field); color: var(--on-navy); }
+    .tone-navy .h2 { color: var(--on-navy); }
+    .tone-navy .copy { color: var(--on-navy-2); }
+    .tone-navy .label { color: var(--brass-soft); }
+
+    .section-head { margin-bottom: clamp(36px, 5vw, 56px); }
+    .section-head .copy { margin-top: 18px; }
+    @media (min-width: 900px) {
+      .section-head.is-row {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 48px;
+        align-items: end;
+      }
+      .section-head.is-row .copy { margin-top: 0; }
     }
 
+    /* Buttons */
     .btn {
-      position: relative;
-      display: inline-flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 15px 28px;
-      font-size: 0.875rem;
-      letter-spacing: 0.08em;
-      border-radius: 1px;
-      overflow: hidden;
-      z-index: 1;
-      transition: color 0.38s var(--ease-editorial), border-color 0.38s var(--ease-editorial);
-    }
-    .btn::before {
-      content: "";
-      position: absolute;
-      inset: 0;
-      z-index: -1;
-      transform: scaleX(0);
-      transform-origin: right center;
-      transition: transform 0.45s var(--ease-editorial);
-    }
-    .btn:hover::before {
-      transform: scaleX(1);
-      transform-origin: left center;
-    }
-
-    .btn-primary {
-      background-color: #C9A96E;
-      border: 1px solid #C9A96E;
-      color: #050B16;
-      font-weight: 500;
-    }
-    .btn-primary::before {
-      background-color: #E5CCA0;
-    }
-
-    .btn-outline {
-      background-color: transparent;
-      border: 1px solid var(--line-gold-strong);
-      color: #F4F1EA;
-    }
-    .btn-outline::before {
-      background-color: #C9A96E;
-    }
-    .btn-outline:hover {
-      color: #050B16;
-      border-color: #C9A96E;
-    }
-
-    .text-link {
-      display: inline-flex;
-      align-items: center;
-      gap: 12px;
-      font-size: 0.875rem;
-      letter-spacing: 0.1em;
-      color: #E5CCA0;
-      padding-bottom: 8px;
-      border-bottom: 1px solid var(--line-gold-strong);
-      transition: border-color 0.35s var(--ease-editorial), color 0.35s var(--ease-editorial);
-    }
-    .text-link:hover {
-      border-bottom-color: #E5CCA0;
-      color: #F4F1EA;
-    }
-
-    /* =====================================================================
-       6. FIXED HEADER & MOBILE DRAWER
-    ===================================================================== */
-    #site-header {
-      position: fixed;
-      top: 0;
-      left: 0;
-      right: 0;
-      z-index: 100;
-      height: var(--header-h);
-      background-color: rgba(8, 18, 36, 0.72);
-      backdrop-filter: blur(8px);
-      -webkit-backdrop-filter: blur(8px);
-      border-bottom: 1px solid rgba(201, 169, 110, 0.12);
-      display: flex;
-      align-items: center;
-      transition: height 0.4s var(--ease-editorial), background-color 0.4s var(--ease-editorial), border-color 0.4s var(--ease-editorial);
-    }
-    #site-header.is-scrolled {
-      height: 68px;
-      background-color: rgba(5, 11, 22, 0.92);
-      border-bottom-color: var(--line-gold);
-    }
-
-    .header-inner {
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 24px;
-    }
-
-    /* Explicit color/reset on all header interactive elements */
-    #site-header a,
-    #site-header button {
-      color: #EAE4D7;
-      text-decoration: none;
-      background: transparent;
-      border: none;
-    }
-
-    .brand-mark-btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 4px 0;
-    }
-    .brand-mark-svg {
-      display: block;
-      width: 42px;
-      height: 42px;
-      transition: transform 0.42s var(--ease-editorial), filter 0.42s var(--ease-editorial);
-    }
-    .brand-mark-btn:hover .brand-mark-svg {
-      transform: scale(1.05);
-      filter: drop-shadow(0 0 8px rgba(229, 204, 160, 0.35));
-    }
-
-    .desktop-nav {
-      display: none;
-      align-items: center;
-      gap: 32px;
-    }
-    @media (min-width: 960px) {
-      .desktop-nav { display: flex; }
-    }
-
-    #site-header .nav-link {
-      position: relative;
-      font-size: 0.82rem;
-      letter-spacing: 0.09em;
-      color: #EAE4D7;
-      padding-block: 4px;
-      transition: color 0.35s ease;
-    }
-    #site-header .nav-link::after {
-      content: "";
-      position: absolute;
-      left: 0;
-      bottom: -2px;
-      width: 100%;
-      height: 1px;
-      background-color: #C9A96E;
-      transform: scaleX(0);
-      transform-origin: right center;
-      transition: transform 0.42s var(--ease-editorial);
-    }
-    #site-header .nav-link:hover,
-    #site-header .nav-link.is-current {
-      color: #C9A96E;
-    }
-    #site-header .nav-link:hover::after,
-    #site-header .nav-link.is-current::after {
-      transform: scaleX(1);
-      transform-origin: left center;
-    }
-
-    #site-header .nav-cta {
-      padding: 10px 22px;
-      border: 1px solid #C9A96E;
-      font-size: 0.78rem;
+      gap: 18px;
+      min-height: 58px;
+      padding: 14px 34px;
+      border-radius: 0;
+      font-size: 0.95rem;
+      font-weight: 500;
       letter-spacing: 0.12em;
-      color: #E5CCA0;
-      transition: background-color 0.35s var(--ease-editorial), color 0.35s var(--ease-editorial);
+      line-height: 1.4;
+      transition: background-color 0.25s var(--ease), color 0.25s var(--ease), border-color 0.25s var(--ease);
     }
-    #site-header .nav-cta:hover,
-    #site-header .nav-cta.is-current {
-      background-color: #C9A96E;
-      color: #050B16;
+    .btn svg, .link svg {
+      width: 16px;
+      height: 16px;
+      flex-shrink: 0;
+      transition: transform 0.25s var(--ease);
     }
+    .btn:hover svg, .link:hover svg { transform: translateX(4px); }
 
-    /* Mobile Hamburger */
-    .menu-toggle-btn {
+    .btn-primary { background: var(--navy); color: var(--on-navy); border: 1px solid var(--navy); box-shadow: inset 0 0 0 1px var(--gold-line); }
+    .btn-primary:hover { background: var(--navy-2); border-color: var(--navy-2); color: var(--brass-soft); }
+    .btn-outline { background: transparent; color: var(--ink); border: 1px solid var(--brass); }
+    .btn-outline:hover { border-color: var(--navy); background: var(--navy); color: var(--on-navy); }
+    .tone-navy .btn-primary, .hero .btn-primary { background: linear-gradient(135deg, #C9A86A, #E3CC9C); border-color: #D6BA84; color: var(--navy); box-shadow: none; }
+    .tone-navy .btn-primary:hover, .hero .btn-primary:hover { background: linear-gradient(135deg, #D6BA84, #EEDCB4); border-color: #E3CC9C; color: var(--navy); }
+
+    .link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.95rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--ink);
+      padding-bottom: 6px;
+      border-bottom: 1px solid var(--brass);
+      transition: color 0.25s var(--ease);
+    }
+    .link:hover { color: var(--brass); }
+    .tone-navy .link, .hero .link { color: var(--on-navy); border-bottom-color: var(--brass-soft); }
+    .tone-navy .link:hover, .hero .link:hover { color: var(--brass-soft); }
+
+    /* Header */
+    #site-header {
+      position: fixed;
+      inset: 0 0 auto 0;
+      z-index: 100;
+      height: var(--header-h);
       display: flex;
+      align-items: center;
+      background: #0A1220;
+      border-bottom: 1px solid rgba(214, 186, 132, 0.14);
+      transition: border-color 0.25s var(--ease), box-shadow 0.25s var(--ease);
+    }
+    #site-header.is-scrolled {
+      border-bottom-color: var(--gold-line);
+      box-shadow: 0 8px 28px rgba(5, 10, 20, 0.25);
+    }
+    .header-inner { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .brand {
+      display: inline-flex;
       align-items: center;
       gap: 12px;
-      padding: 8px 0;
+      color: var(--on-navy);
     }
-    @media (min-width: 960px) {
-      .menu-toggle-btn { display: none; }
-    }
-    .menu-toggle-label {
-      font-family: var(--font-en);
-      font-size: 0.72rem;
-      letter-spacing: 0.24em;
-      color: #E5CCA0;
-    }
-    .menu-bars {
-      width: 24px;
-      display: flex;
-      flex-direction: column;
-      gap: 6px;
-    }
-    .menu-bars span {
-      display: block;
-      height: 1px;
-      background-color: #E5CCA0;
-    }
-    .menu-bars span:last-child {
-      width: 16px;
-      margin-left: auto;
+    .brand svg { width: 42px; height: 42px; display: block; }
+    .brand-name {
+      font-family: var(--font-latin);
+      font-size: 1.45rem;
+      font-weight: 400;
+      letter-spacing: 0.22em;
+      line-height: 1;
     }
 
-    /* Mobile Drawer */
+    .desktop-nav { display: none; align-items: center; gap: 30px; }
+    @media (min-width: 960px) { .desktop-nav { display: flex; } }
+    .nav-link {
+      position: relative;
+      font-size: 0.9rem;
+      letter-spacing: 0.1em;
+      color: var(--on-navy-2);
+      padding-block: 6px;
+      transition: color 0.2s var(--ease);
+    }
+    .nav-link:hover, .nav-link.is-current { color: var(--brass-soft); }
+    .nav-link.is-current::after {
+      content: "";
+      position: absolute;
+      left: 0; right: 0; bottom: 0;
+      height: 1px;
+      background: var(--brass-soft);
+    }
+    .nav-cta {
+      padding: 10px 24px;
+      border: 1px solid var(--brass-soft);
+      color: var(--brass-soft);
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.12em;
+      transition: background-color 0.25s var(--ease), color 0.25s var(--ease);
+    }
+    .nav-cta:hover, .nav-cta.is-current { background: var(--brass-soft); color: var(--navy); }
+
+    .menu-toggle {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.875rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--on-navy);
+      padding: 8px 0;
+    }
+    @media (min-width: 960px) { #mobile-menu-open { display: none; } }
+    .menu-bars { width: 20px; display: grid; gap: 5px; }
+    .menu-bars span { display: block; height: 1px; background: var(--brass-soft); }
+
     #mobile-menu {
       position: fixed;
       inset: 0;
       z-index: 150;
-      background-color: #050B16;
+      background: var(--navy-field);
+      color: var(--on-navy);
+      display: flex;
+      flex-direction: column;
+      padding: 0 var(--gutter) 32px;
+      overflow-y: auto;
       opacity: 0;
       visibility: hidden;
       pointer-events: none;
-      transition: opacity 0.42s var(--ease-editorial), visibility 0.42s var(--ease-editorial);
+      transition: opacity 0.25s var(--ease), visibility 0.25s var(--ease);
+    }
+    #mobile-menu.is-open { opacity: 1; visibility: visible; pointer-events: auto; }
+    .mobile-menu-top {
+      height: var(--header-h);
       display: flex;
-      flex-direction: column;
+      align-items: center;
       justify-content: space-between;
-      padding: 20px clamp(20px, 5vw, 40px) 36px;
+      flex-shrink: 0;
     }
-    #mobile-menu.is-open {
-      opacity: 1;
-      visibility: visible;
-      pointer-events: all;
-    }
-    #mobile-menu a,
-    #mobile-menu button {
-      color: #EAE4D7;
-      text-decoration: none;
-      background: transparent;
-      border: none;
-      text-align: left;
-    }
-    .mobile-menu-list {
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-      margin-block: auto;
-    }
+    .mobile-menu-list { margin-top: 24px; border-top: 1px solid var(--line-navy); }
     .mobile-menu-item {
       width: 100%;
       display: flex;
-      align-items: baseline;
       justify-content: space-between;
-      padding-bottom: 14px;
-      border-bottom: 1px solid var(--line-gold) !important;
-    }
-    .mobile-menu-ja {
-      font-family: var(--font-mincho);
-      font-size: 1.3rem;
-      letter-spacing: 0.08em;
-    }
-    .mobile-menu-en {
-      font-family: var(--font-en);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: #C9A96E;
-    }
-
-    /* =====================================================================
-       7. HERO SECTION (NEVER opacity: 0)
-    ===================================================================== */
-    .hero-section {
-      padding-top: clamp(28px, 4vw, 52px);
-      padding-bottom: clamp(64px, 8vw, 108px);
-      background-color: #081224;
-    }
-    .hero-meta {
-      display: flex;
-      flex-wrap: wrap;
       align-items: center;
-      justify-content: space-between;
-      gap: 12px;
-      padding-bottom: 18px;
-      border-bottom: 1px solid var(--line-gold);
+      padding: 20px 2px;
+      border-bottom: 1px solid var(--line-navy);
+      letter-spacing: 0.08em;
+      font-family: var(--font-head);
+      font-size: 1.2rem;
+      font-weight: 600;
+      text-align: left;
     }
-    .hero-grid {
+    .mobile-menu-item::after { content: "→"; font-family: var(--font-body); font-size: 0.95rem; color: var(--brass-soft); }
+    .mobile-menu-foot { margin-top: auto; padding-top: 32px; font-size: 0.875rem; color: var(--on-navy-2); }
+
+    /* Pages */
+    main { padding-top: var(--header-h); background: linear-gradient(#0A1220 0 var(--header-h), transparent var(--header-h)); }
+    .page { display: none; }
+    .page.is-active { display: block; }
+
+    .transition-curtain {
+      position: fixed;
+      inset: 0;
+      z-index: 200;
+      background: var(--navy);
+      opacity: 0;
+      visibility: hidden;
+      pointer-events: none;
+      transition: opacity 0.18s var(--ease), visibility 0.18s var(--ease);
+    }
+    .transition-curtain.is-active { opacity: 1; visibility: visible; pointer-events: all; }
+
+    /* Hero */
+    .hero {
       display: grid;
       grid-template-columns: 1fr;
-      gap: 48px;
-      align-items: center;
-      padding-top: clamp(32px, 5vw, 56px);
+      background: var(--navy-field);
+      color: var(--on-navy);
+      border-bottom: 1px solid var(--gold-line);
     }
-    @media (min-width: 960px) {
-      .hero-grid {
-        grid-template-columns: 1.25fr 0.85fr;
-        gap: 56px;
-      }
-    }
-
-    .hero-copy-wrap {
+    .hero .label { color: var(--brass-soft); }
+    .hero-copy {
+      padding: clamp(48px, 8vw, 104px) var(--gutter) clamp(56px, 8vw, 104px);
       display: flex;
-      gap: 34px;
-      align-items: flex-start;
-    }
-    .hero-vertical {
-      display: none;
       flex-direction: column;
-      align-items: center;
-      gap: 20px;
-      padding-top: 6px;
-      flex-shrink: 0;
+      justify-content: center;
     }
-    @media (min-width: 1120px) {
-      .hero-vertical { display: flex; }
-    }
-    .hero-vertical-text {
-      font-family: var(--font-mincho);
-      font-size: 0.72rem;
-      letter-spacing: 0.35em;
-      color: #8490A5;
-    }
-
-    .scroll-track {
-      position: relative;
-      width: 1px;
-      height: 68px;
-      background-color: var(--line-gold);
-      overflow: hidden;
-    }
-    .scroll-track::after {
-      content: "";
-      position: absolute;
-      top: -100%;
-      left: 0;
-      width: 100%;
-      height: 100%;
-      background-color: #E5CCA0;
-      animation: scrollPulse 2.4s var(--ease-editorial) infinite;
-    }
-    @keyframes scrollPulse {
-      0% { transform: translateY(0); }
-      50% { transform: translateY(100%); }
-      100% { transform: translateY(200%); }
-    }
-
     .hero-title {
-      font-family: var(--font-mincho);
-      font-size: clamp(2.1rem, 4.5vw, 3.6rem);
-      font-weight: 400;
-      line-height: 1.38;
+      margin-top: 20px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.6rem, 7.6vw, 2.5rem);
+      line-height: 1.55;
       letter-spacing: 0.06em;
-      color: #F4F1EA;
-      margin-top: 16px;
-      margin-bottom: 28px;
+      font-feature-settings: "palt" 1;
+      color: var(--on-navy);
     }
+    .hero-title .line { display: inline-block; white-space: nowrap; }
+    @media (min-width: 640px) { .hero-title .indent { margin-left: 0.6em; } }
     .hero-lead {
-      font-size: clamp(0.88rem, 1.15vw, 0.96rem);
-      line-height: 2.1;
-      color: #C2C9D6;
-      max-width: 560px;
-      margin-bottom: 36px;
+      margin-top: 28px;
+      max-width: 34em;
+      font-size: 1.02rem;
+      line-height: 2.15;
+      color: var(--on-navy-2);
     }
     .hero-actions {
+      margin-top: 44px;
       display: flex;
       flex-wrap: wrap;
-      gap: 16px;
-    }
-    .hero-actions .btn {
-      width: 100%;
-    }
-    @media (min-width: 560px) {
-      .hero-actions .btn { width: auto; }
-    }
-
-    .hero-visual-frame {
-      position: relative;
-      border: 1px solid var(--line-gold);
-      background-color: #0D1B33;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-      display: flex;
       align-items: center;
-      justify-content: center;
+      gap: 20px 32px;
     }
-    .hero-visual-caption {
+    @media (max-width: 559px) { .hero-actions .btn { width: 100%; } }
+
+    .hero-panel {
+      position: relative;
+      background: radial-gradient(70% 55% at 40% 35%, rgba(214, 186, 132, 0.12), transparent 70%), rgba(5, 10, 20, 0.35);
+      color: var(--on-navy);
+      padding: 40px var(--gutter);
+      border-top: 1px solid var(--line-navy);
+      display: grid;
+      gap: 32px;
+      overflow: hidden;
+    }
+    .hero-panel-top {
+      position: relative;
       display: flex;
       justify-content: space-between;
       align-items: center;
-      margin-top: 12px;
-      font-family: var(--font-en);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: #8490A5;
+      gap: 24px;
     }
-
-    @keyframes starBreathe {
-      0%, 100% { opacity: 0.35; transform: scale(0.92); }
-      50% { opacity: 0.92; transform: scale(1.08); }
+    .hero-mark { width: 120px; height: 120px; display: block; filter: drop-shadow(0 10px 30px rgba(214, 186, 132, 0.18)); }
+    .hero-vertical {
+      writing-mode: vertical-rl;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1.15rem;
+      letter-spacing: 0.45em;
+      color: var(--brass-soft);
+      padding-left: 18px;
+      border-left: 1px solid rgba(212, 183, 127, 0.35);
     }
-    .hero-star-aura {
-      transform-box: fill-box;
-      transform-origin: center;
-      animation: starBreathe 4.2s ease-in-out infinite;
-    }
-
-    /* =====================================================================
-       8. TOP: THE 5 CREDOS ACCORDION
-    ===================================================================== */
-    .credo-list {
-      border-top: 1px solid var(--line-gold);
-    }
-    .credo-item {
-      position: relative;
-      border-bottom: 1px solid var(--line-gold);
-      padding: 26px 16px 26px 0;
-      cursor: pointer;
-      transition: background-color 0.38s var(--ease-editorial), padding-left 0.42s var(--ease-editorial);
-    }
-    .credo-item::before {
-      content: "";
-      position: absolute;
-      left: 0;
-      top: 0;
-      bottom: 0;
-      width: 2px;
-      background-color: #C9A96E;
-      transform: scaleY(0);
-      transform-origin: top center;
-      transition: transform 0.48s var(--ease-editorial);
-    }
-    .credo-item.is-open {
-      background-color: rgba(13, 27, 51, 0.7);
-      padding-left: 22px;
-    }
-    .credo-item.is-open::before {
-      transform: scaleY(1);
-    }
-    .credo-head {
-      display: grid;
-      grid-template-columns: 52px 1fr auto;
-      gap: 16px;
+    .hero-index { position: relative; border-top: 1px solid var(--line-navy); }
+    .hero-index button {
+      width: 100%;
+      display: flex;
+      justify-content: space-between;
       align-items: baseline;
-    }
-    @media (min-width: 768px) {
-      .credo-head {
-        grid-template-columns: 76px 1.2fr 1fr auto;
-      }
-    }
-    .credo-initial {
-      font-family: var(--font-en);
-      font-size: clamp(2.1rem, 3.2vw, 2.9rem);
-      line-height: 1;
-      color: #C9A96E;
-      transition: color 0.35s ease;
-    }
-    .credo-item:hover .credo-initial {
-      color: #E5CCA0;
-    }
-    .credo-sublabel {
-      font-family: var(--font-en);
-      font-size: 0.7rem;
-      letter-spacing: 0.2em;
-      color: #8490A5;
-      display: block;
-      margin-bottom: 4px;
-    }
-    .credo-title {
-      font-family: var(--font-mincho);
-      font-size: clamp(1.08rem, 1.6vw, 1.3rem);
-      font-weight: 400;
-      color: #F4F1EA;
-    }
-    .credo-meaning {
-      display: none;
-      font-size: 0.78rem;
-      letter-spacing: 0.12em;
-      color: #8490A5;
-    }
-    @media (min-width: 768px) {
-      .credo-meaning { display: block; }
-    }
-    .credo-state {
-      font-family: var(--font-en);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: #C9A96E;
-    }
-    .credo-body {
-      display: grid;
-      grid-template-rows: 0fr;
-      opacity: 0;
-      transition: grid-template-rows 0.5s var(--ease-editorial), opacity 0.42s var(--ease-editorial);
-    }
-    .credo-item.is-open .credo-body {
-      grid-template-rows: 1fr;
-      opacity: 1;
-    }
-    .credo-body-inner {
-      overflow: hidden;
-    }
-    .credo-desc {
-      padding-top: 18px;
-      font-size: 0.92rem;
-      line-height: 2.05;
-      color: #C2C9D6;
-    }
-    @media (min-width: 768px) {
-      .credo-desc { padding-left: 92px; max-width: 740px; }
-    }
-
-    /* =====================================================================
-       9. TOP: SERVICES INTERACTIVE PREVIEW
-    ===================================================================== */
-    .services-preview-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 48px;
-      align-items: start;
-    }
-    @media (min-width: 960px) {
-      .services-preview-grid {
-        grid-template-columns: 7fr 5fr;
-        gap: 56px;
-      }
-    }
-    .service-row {
-      width: 100%;
-      text-align: left;
-      display: flex;
-      align-items: flex-start;
-      justify-content: space-between;
-      gap: 20px;
-      padding: 26px 0;
-      border-bottom: 1px solid var(--line-gold);
-      transition: padding-left 0.42s var(--ease-editorial);
-    }
-    .service-row:hover,
-    .service-row.is-active {
-      padding-left: 12px;
-    }
-    .service-row-title {
-      font-family: var(--font-mincho);
-      font-size: clamp(1.18rem, 1.8vw, 1.48rem);
-      font-weight: 400;
-      color: #F4F1EA;
-      margin-top: 6px;
-      margin-bottom: 6px;
-      transition: color 0.35s ease;
-    }
-    .service-row:hover .service-row-title,
-    .service-row.is-active .service-row-title {
-      color: #E5CCA0;
-    }
-    .service-row-brief {
-      font-size: 0.84rem;
-      color: #8490A5;
-    }
-
-    .service-visual-stage {
-      position: relative;
-      border: 1px solid var(--line-gold);
-      background-color: #081224;
-      aspect-ratio: 4 / 5;
-      overflow: hidden;
-    }
-    .service-svg-slide {
-      position: absolute;
-      inset: 0;
-      opacity: 0;
-      transform: scale(1.03);
-      transition: opacity 0.6s var(--ease-editorial), transform 0.85s var(--ease-editorial);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 28px;
-    }
-    .service-svg-slide.is-active {
-      opacity: 1;
-      transform: scale(1);
-    }
-    .service-visual-meta {
-      margin-top: 16px;
-      padding-top: 14px;
-      border-top: 1px solid var(--line-gold);
-    }
-
-    /* =====================================================================
-       10. PORTRAIT PHOTO AREA & SUBPAGE LAYOUTS
-    ===================================================================== */
-    .photo-frame {
-      position: relative;
-      aspect-ratio: 4 / 5;
-      background: linear-gradient(155deg, #122440 0%, #050B16 100%);
-      border: 1px solid var(--line-gold-strong);
-      display: flex;
-      flex-direction: column;
-      align-items: center;
-      justify-content: center;
-      text-align: center;
-      padding: 36px;
-      overflow: hidden;
-    }
-    .photo-frame::before {
-      content: "";
-      position: absolute;
-      inset: 14px;
-      border: 1px solid var(--line-gold);
-      pointer-events: none;
-    }
-    .photo-frame::after {
-      content: "";
-      position: absolute;
-      top: 14px;
-      left: 14px;
-      width: 24px;
-      height: 24px;
-      border-top: 1px solid #E5CCA0;
-      border-left: 1px solid #E5CCA0;
-      pointer-events: none;
-    }
-
-    .page-header {
-      padding-top: clamp(48px, 7vw, 88px);
-      padding-bottom: clamp(44px, 6vw, 72px);
-      border-bottom: 1px solid var(--line-gold);
-      background-color: #081224;
-    }
-    .page-title {
-      font-family: var(--font-mincho);
-      font-size: clamp(1.9rem, 3.8vw, 3rem);
-      font-weight: 400;
-      line-height: 1.38;
-      color: #F4F1EA;
-      margin-top: 14px;
-    }
-
-    /* PHILOSOPHY: 5 CREDOS EDITORIAL GRID */
-    .credo-detail-row {
-      position: relative;
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 20px;
-      padding-block: clamp(40px, 6vw, 64px);
-      border-bottom: 1px solid var(--line-gold);
-      overflow: hidden;
-    }
-    @media (min-width: 820px) {
-      .credo-detail-row {
-        grid-template-columns: 2.5fr 4fr 5.5fr;
-        gap: 36px;
-        align-items: start;
-      }
-    }
-    .credo-watermark {
-      position: absolute;
-      right: 12px;
-      top: 50%;
-      transform: translateY(-50%);
-      font-family: var(--font-en);
-      font-size: clamp(8rem, 15vw, 13rem);
-      line-height: 1;
-      color: rgba(201, 169, 110, 0.045);
-      pointer-events: none;
-      user-select: none;
-    }
-
-    /* SERVICES DETAIL BLOCKS */
-    .service-detail-block {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 40px;
-      padding-block: clamp(56px, 8vw, 96px);
-      border-bottom: 1px solid var(--line-gold);
-      align-items: center;
-    }
-    @media (min-width: 960px) {
-      .service-detail-block {
-        grid-template-columns: 1.15fr 0.85fr;
-        gap: 64px;
-      }
-      .service-detail-block.is-reversed .service-detail-text { order: 2; }
-      .service-detail-block.is-reversed .service-detail-art { order: 1; }
-    }
-    .service-bullet-list {
-      margin-top: 24px;
-      padding-top: 20px;
-      border-top: 1px solid var(--line-gold);
-      display: flex;
-      flex-direction: column;
       gap: 12px;
+      padding: 13px 0;
+      border-bottom: 1px solid var(--line-navy);
+      text-align: left;
+      line-height: 1.6;
+      color: var(--on-navy);
+      transition: color 0.2s var(--ease);
     }
-    .service-bullet-list li {
+    .hero-index button:hover { color: var(--brass-soft); }
+    .hero-index-key { font-size: 0.8rem; color: var(--brass-soft); width: 3.5em; flex-shrink: 0; }
+    .hero-index-name { flex: 1; font-size: 0.92rem; letter-spacing: 0.02em; word-break: keep-all; overflow-wrap: anywhere; }
+    .hero-index-go { color: var(--on-navy-2); font-size: 0.9rem; }
+    .hero-place { position: relative; font-size: 0.85rem; color: var(--on-navy-2); }
+
+    @media (min-width: 960px) {
+      .hero {
+        grid-template-columns: minmax(0, 1.4fr) minmax(380px, 0.7fr);
+        min-height: min(calc(100vh - var(--header-h)), 800px);
+      }
+      .hero-copy {
+        padding-left: max(var(--gutter), calc((100vw - var(--wrap)) / 2 + var(--gutter)));
+        padding-right: clamp(32px, 4vw, 64px);
+      }
+      .hero-panel {
+        padding: 48px max(40px, calc((100vw - var(--wrap)) / 2 + 40px)) 44px 40px;
+        grid-template-rows: 1fr auto auto;
+        gap: 24px;
+        border-top: 0;
+        border-left: 1px solid var(--line-navy);
+      }
+      .hero-title { font-size: clamp(1.95rem, 3.5vw, 3.2rem); }
+      .hero-mark { width: clamp(140px, 15vw, 210px); height: auto; aspect-ratio: 1; }
+      .hero-vertical { font-size: 1.3rem; }
+    }
+
+    /* Philosophy digest */
+    .digest {
+      display: grid;
+      gap: 40px;
+    }
+    .digest-quote {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.7rem, 3.4vw, 2.75rem);
+      line-height: 1.7;
+      letter-spacing: 0.07em;
+      font-feature-settings: "palt" 1;
+      margin-top: 22px;
+    }
+    .digest-quote em {
+      font-style: normal;
+      color: var(--brass);
+    }
+    .digest-body { display: grid; gap: 20px; }
+    .digest-foot { margin-top: 8px; }
+    @media (min-width: 900px) {
+      .digest-body { grid-template-columns: 1fr 1fr; gap: 56px; padding-left: 18%; }
+      .digest-foot { padding-left: 18%; }
+    }
+
+    /* Credo */
+    .credo-list { border-top: 1px solid rgba(138, 106, 52, 0.5); }
+    .credo-item {
+      display: grid;
+      grid-template-columns: 56px 1fr;
+      gap: 6px 18px;
+      padding: 28px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .credo-letter {
+      grid-row: span 2;
+      font-family: var(--font-latin);
+      font-style: italic;
+      font-size: 2.6rem;
+      line-height: 1;
+      color: var(--brass);
+    }
+    .credo-word { font-size: 0.85rem; color: var(--muted); }
+    .credo-word .latin { font-size: 1rem; color: var(--ink-2); margin-right: 8px; }
+    .credo-title {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.15rem, 1.7vw, 1.35rem);
+      line-height: 1.5;
+      margin-top: 2px;
+    }
+    .credo-desc { color: var(--ink-2); font-size: 0.97rem; line-height: 1.95; margin-top: 6px; }
+    .tone-navy .credo-list { border-top-color: var(--gold-line); }
+    .tone-navy .credo-item { border-bottom-color: var(--line-navy); }
+    .tone-navy .credo-letter { color: var(--brass-soft); }
+    .tone-navy .credo-word { color: var(--on-navy-2); }
+    .tone-navy .credo-word .latin { color: var(--brass-soft); }
+    .tone-navy .credo-desc { color: var(--on-navy-2); }
+    @media (min-width: 860px) {
+      .credo-item {
+        grid-template-columns: 90px minmax(0, 1fr) minmax(0, 1.25fr);
+        gap: 32px;
+        align-items: center;
+        padding: 32px 0;
+      }
+      .credo-letter { grid-row: auto; font-size: 3.2rem; }
+      .credo-desc { margin-top: 0; }
+    }
+
+    /* Services preview */
+    .service-grid { display: grid; gap: 20px; }
+    @media (min-width: 900px) {
+      .service-grid { grid-template-columns: repeat(3, 1fr); gap: 24px; align-items: start; }
+      .service-grid .service-card { min-height: 380px; }
+      .service-grid .service-card:nth-child(2) { margin-top: 40px; }
+      .service-grid .service-card:nth-child(3) { margin-top: 80px; }
+    }
+    .service-card {
       display: flex;
-      align-items: flex-start;
-      gap: 14px;
-      font-size: 0.9rem;
-      color: #F4F1EA;
+      flex-direction: column;
+      text-align: left;
+      background: var(--white);
+      padding: 40px 32px 32px;
+      border: 1px solid rgba(138, 106, 52, 0.28);
+      box-shadow: 0 18px 40px -28px rgba(18, 29, 49, 0.35);
+      transition: transform 0.35s var(--ease), box-shadow 0.35s var(--ease), border-color 0.35s var(--ease);
     }
-    .service-bullet-list li::before {
-      content: "";
-      width: 16px;
-      height: 1px;
-      background-color: #C9A96E;
-      margin-top: 14px;
-      flex-shrink: 0;
+    .service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 26px 48px -26px rgba(18, 29, 49, 0.4);
+      border-color: var(--brass);
     }
-    .service-detail-art {
-      border: 1px solid var(--line-gold);
-      background-color: #081224;
-      aspect-ratio: 4 / 3;
-      display: flex;
+    .service-glyph {
+      display: inline-flex;
       align-items: center;
       justify-content: center;
-      padding: 24px;
+      width: 68px;
+      height: 68px;
+      background: var(--navy);
+      box-shadow: inset 0 0 0 4px var(--navy), inset 0 0 0 5px var(--gold-line);
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1.9rem;
+      line-height: 1;
+      color: var(--brass-soft);
     }
-
-    /* DEFINITION TABLE */
-    .def-table {
-      border-top: 1px solid var(--line-gold);
-    }
-    .def-row {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 6px;
-      padding-block: 22px;
-      border-bottom: 1px solid var(--line-gold);
-    }
-    @media (min-width: 640px) {
-      .def-row {
-        grid-template-columns: 200px 1fr;
-        gap: 24px;
-      }
-    }
-    .def-row dt {
-      font-size: 0.78rem;
-      letter-spacing: 0.14em;
-      color: #C9A96E;
-    }
-    .def-row dd {
-      font-size: 0.94rem;
-      color: #F4F1EA;
-    }
-    .contact-mail {
-      color: #F4F1EA;
+    .service-card h3 {
+      margin-top: 22px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1.22rem;
+      line-height: 1.6;
       letter-spacing: 0.04em;
-      transition: color 0.35s ease;
-      word-break: break-all;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
     }
-    .contact-mail:hover {
-      color: #E5CCA0;
+    .service-card p { margin-top: 12px; color: var(--ink-2); font-size: 0.95rem; line-height: 1.9; flex: 1; }
+    .service-more {
+      margin-top: 28px;
+      padding-top: 16px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 8px;
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.1em;
+      color: var(--brass);
+    }
+    .service-more svg { width: 15px; height: 15px; transition: transform 0.25s var(--ease); }
+    .service-card:hover .service-more svg { transform: translateX(4px); }
+
+    /* Representative */
+    .profile { display: grid; gap: 40px; align-items: center; }
+    @media (min-width: 900px) { .profile { grid-template-columns: minmax(260px, 0.8fr) 1.2fr; gap: 72px; } }
+    .plate {
+      position: relative;
+      aspect-ratio: 4 / 5;
+      max-width: 420px;
+      width: 100%;
+      background: var(--navy-field);
+      color: var(--on-navy);
+      padding: 40px;
+      box-shadow: 0 30px 60px -36px rgba(13, 23, 41, 0.6);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      overflow: hidden;
+    }
+    .plate::before { content: ""; position: absolute; inset: 14px; border: 1px solid var(--gold-line); pointer-events: none; }
+    .plate svg { width: 58%; height: auto; aspect-ratio: 1; align-self: center; margin-block: auto; }
+    .plate-role {
+      padding-top: 18px;
+      border-top: 1px solid var(--line-navy);
+      font-size: 0.85rem;
+      color: var(--on-navy-2);
+      line-height: 1.7;
+    }
+    .plate-role .latin { display: block; font-size: 1.3rem; letter-spacing: 0.1em; color: var(--brass-soft); }
+    @media (max-width: 899px) {
+      .plate { aspect-ratio: auto; max-width: none; flex-direction: row; align-items: center; gap: 20px; padding: 30px; }
+      .plate::before { inset: 10px; }
+      .plate svg { width: 84px; margin: 0; }
+      .plate-role { border-top: 0; padding-top: 0; flex: 1; }
     }
 
-    /* =====================================================================
-       11. CONTACT FORM
-    ===================================================================== */
-    .form-group {
-      margin-bottom: 34px;
+    .person { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; margin-top: 12px; }
+    .person-name { font-family: var(--font-head); font-weight: 600; font-size: 1.6rem; }
+    .person-en { font-family: var(--font-latin); font-style: italic; color: var(--muted); font-size: 1.05rem; }
+    .person-meta { font-size: 0.9rem; color: var(--muted); }
+    .quote {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.3rem, 2.2vw, 1.7rem);
+      line-height: 1.7;
+      letter-spacing: 0.06em;
+      margin: 32px 0 28px;
+      padding-left: 22px;
+      border-left: 1px solid var(--brass);
     }
-    .form-label {
-      display: block;
-      font-size: 0.8rem;
-      letter-spacing: 0.12em;
-      color: #F4F1EA;
-      margin-bottom: 10px;
+
+    /* CTA */
+    .cta { display: grid; gap: 28px; align-items: center; }
+    @media (min-width: 900px) { .cta { grid-template-columns: 1fr auto; gap: 56px; } }
+    .cta .copy { margin-top: 16px; }
+
+    /* Subpages */
+    .page-header {
+      background: var(--navy-field);
+      color: var(--on-navy);
+      padding-block: clamp(56px, 8vw, 100px);
+      border-bottom: 1px solid var(--gold-line);
     }
-    .form-label .req {
-      color: #C9A96E;
-      margin-left: 4px;
+    .page-header .label { color: var(--brass-soft); }
+    .page-header .copy { color: var(--on-navy-2); }
+    .page-title {
+      margin-top: 12px;
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: clamp(1.75rem, 3.5vw, 2.7rem);
+      line-height: 1.5;
+      letter-spacing: 0.07em;
+      font-feature-settings: "palt" 1;
+      word-break: keep-all;
+      overflow-wrap: anywhere;
     }
+    .page-header .copy { margin-top: 16px; }
+
+    .split { display: grid; gap: 32px; }
+    @media (min-width: 900px) { .split { grid-template-columns: 0.9fr 1.1fr; gap: 72px; align-items: start; } }
+    .pull {
+      font-family: var(--font-head);
+      font-weight: 600;
+      font-size: 1.15rem;
+      line-height: 1.8;
+      color: var(--ink);
+      background: var(--paper);
+      padding: 24px 28px;
+      border-left: 2px solid var(--brass);
+      margin-block: 1.5em !important;
+    }
+
+    .table { border-top: 1px solid rgba(138, 106, 52, 0.5); }
+    .table-row {
+      display: grid;
+      gap: 4px;
+      padding: 18px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    @media (min-width: 640px) { .table-row { grid-template-columns: 10em 1fr; gap: 24px; align-items: baseline; } }
+    .table-row dt { font-size: 0.9rem; font-weight: 500; letter-spacing: 0.1em; color: var(--brass); }
+    .table-row dd { color: var(--ink); }
+
+    .service-detail {
+      display: grid;
+      gap: 20px;
+      padding-block: clamp(48px, 7vw, 80px);
+      border-bottom: 1px solid var(--line);
+    }
+    .service-detail:last-child { border-bottom: 0; }
+    @media (min-width: 900px) {
+      .service-detail { grid-template-columns: 0.9fr 1.1fr; gap: 64px; align-items: start; }
+    }
+    .service-detail .service-glyph { width: 80px; height: 80px; font-size: 2.3rem; }
+    .service-detail .h2 { margin-top: 24px; font-size: clamp(1.4rem, 2.1vw, 1.8rem); word-break: keep-all; overflow-wrap: anywhere; }
+    .points { margin-top: 28px; display: grid; border-top: 1px solid var(--line); }
+    .points li {
+      position: relative;
+      padding: 14px 0 14px 26px;
+      border-bottom: 1px solid var(--line);
+      color: var(--ink);
+      font-size: 0.97rem;
+    }
+    .points li::before {
+      content: "";
+      position: absolute;
+      left: 4px;
+      top: 50%;
+      width: 6px;
+      height: 6px;
+      margin-top: -3px;
+      background: var(--brass);
+      transform: rotate(45deg);
+    }
+    .service-detail .btn { margin-top: 28px; }
+
+    .sign { margin-top: 36px; text-align: right; }
+    .sign small { display: block; font-size: 0.85rem; color: var(--muted); }
+    .sign span { font-family: var(--font-head); font-weight: 600; font-size: 1.35rem; letter-spacing: 0.12em; }
+
+    .mail {
+      color: var(--ink);
+      border-bottom: 1px solid var(--brass);
+      overflow-wrap: anywhere;
+      transition: color 0.2s var(--ease);
+    }
+    .mail:hover { color: var(--brass); }
+
+    /* Contact */
+    .contact { display: grid; gap: 40px; }
+    @media (min-width: 960px) { .contact { grid-template-columns: 0.75fr 1.25fr; gap: 64px; align-items: start; } }
+    .contact-info .table { margin-top: 28px; }
+    .contact-info .table-row { grid-template-columns: 1fr; }
+    .form-card {
+      background: var(--white);
+      padding: clamp(24px, 4.5vw, 56px);
+      border: 1px solid rgba(138, 106, 52, 0.25);
+      border-top: 2px solid var(--brass);
+      box-shadow: 0 30px 60px -40px rgba(18, 29, 49, 0.4);
+    }
+    .form-group { margin-bottom: 26px; }
+    .form-label { display: block; font-size: 0.92rem; font-weight: 500; letter-spacing: 0.08em; margin-bottom: 8px; color: var(--ink); }
+    .req { color: #A4472F; margin-left: 4px; }
     .form-control {
       width: 100%;
-      background-color: transparent;
-      border: none;
-      border-bottom: 1px solid var(--line-gold-strong);
-      padding: 13px 0;
-      font-size: 0.95rem;
-      color: #F4F1EA;
-      outline: none;
+      background: var(--paper);
+      border: 1px solid var(--line-strong);
       border-radius: 0;
-      transition: border-color 0.35s ease;
+      padding: 13px 14px;
+      font-size: 1rem;
+      line-height: 1.6;
+      color: var(--ink);
+      outline: none;
+      transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease), box-shadow 0.2s var(--ease);
     }
-    .form-control:focus {
-      border-bottom-color: #E5CCA0;
-    }
-    .form-control::placeholder {
-      color: rgba(132, 144, 165, 0.55);
-    }
-    select.form-control {
-      background-color: #081224;
-      border: 1px solid var(--line-gold-strong);
-      padding: 14px 16px;
-      cursor: pointer;
-    }
-    select.form-control option {
-      background-color: #081224;
-      color: #F4F1EA;
-    }
+    .form-control:focus { border-color: var(--ink); background: var(--white); box-shadow: 0 0 0 3px rgba(20, 35, 59, 0.1); }
+    .form-control::placeholder { color: #8A92A0; }
+    select.form-control { cursor: pointer; }
+    textarea.form-control { resize: vertical; }
 
-    .radio-card-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
-    }
-    @media (min-width: 640px) {
-      .radio-card-grid {
-        grid-template-columns: repeat(3, 1fr);
-      }
-    }
-    .radio-card {
-      position: relative;
-      display: block;
-      cursor: pointer;
-    }
-    .radio-card input {
-      position: absolute;
-      opacity: 0;
-      pointer-events: none;
-    }
-    .radio-card-box {
+    .radio-grid { display: grid; gap: 10px; }
+    @media (min-width: 640px) { .radio-grid { grid-template-columns: repeat(3, 1fr); } }
+    .radio { position: relative; cursor: pointer; }
+    .radio input { position: absolute; opacity: 0; pointer-events: none; }
+    .radio span {
       display: flex;
       align-items: center;
       justify-content: center;
       text-align: center;
-      padding: 15px 14px;
-      border: 1px solid var(--line-gold);
-      font-size: 0.84rem;
-      color: #C2C9D6;
-      transition: all 0.35s var(--ease-editorial);
+      min-height: 50px;
+      padding: 10px;
+      border: 1px solid var(--line-strong);
+      border-radius: 0;
+      font-size: 0.92rem;
+      color: var(--ink-2);
+      background: var(--paper);
+      transition: all 0.2s var(--ease);
     }
-    .radio-card:hover .radio-card-box {
-      border-color: #E5CCA0;
-      color: #F4F1EA;
-    }
-    .radio-card input:checked + .radio-card-box {
-      background-color: #C9A96E;
-      border-color: #C9A96E;
-      color: #050B16;
-      font-weight: 500;
-    }
+    .radio:hover span { border-color: var(--ink); }
+    .radio input:checked + span { background: var(--ink); border-color: var(--ink); color: var(--on-navy); font-weight: 500; }
+    .radio input:focus-visible + span { outline: 2px solid var(--brass); outline-offset: 2px; }
 
     .form-error {
       display: none;
-      padding: 16px 20px;
-      margin-bottom: 28px;
-      border: 1px solid #C9A96E;
-      background-color: rgba(201, 169, 110, 0.12);
-      color: #E5CCA0;
-      font-size: 0.875rem;
+      padding: 14px 18px;
+      margin-bottom: 24px;
+      border-radius: 0;
+      background: #F8EAE5;
+      color: #8A3823;
+      font-size: 0.92rem;
     }
-    .form-error.is-visible {
-      display: block;
+    .form-error.is-visible { display: block; }
+    .summary {
+      margin: 24px 0 32px;
+      padding: 20px 22px;
+      background: var(--paper);
+      border-radius: 0;
+      font-size: 0.95rem;
     }
+    .summary p + p { margin-top: 6px; }
+    .summary b { color: var(--brass); font-weight: 500; margin-right: 8px; }
+    #contact-thanks .h2 { word-break: keep-all; overflow-wrap: anywhere; }
+    @media (max-width: 599px) {
+      .summary p + p { margin-top: 12px; }
+      .summary b { display: block; font-size: 0.82rem; }
+    }
+    .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
-    /* =====================================================================
-       12. COMMON FOOTER
-    ===================================================================== */
-    .site-footer {
-      background-color: #050B16;
-      border-top: 1px solid var(--line-gold);
-      padding: 76px 0 44px;
-    }
-    .footer-top {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 44px;
-      padding-bottom: 52px;
-      border-bottom: 1px solid var(--line-gold);
-    }
-    @media (min-width: 900px) {
-      .footer-top {
-        grid-template-columns: 1fr 1fr;
-        align-items: end;
-      }
-    }
-    .footer-brand-svg {
-      display: block;
-      width: 56px;
-      height: 56px;
-      transition: transform 0.42s var(--ease-editorial), filter 0.42s var(--ease-editorial);
-    }
-    .footer-brand-btn:hover .footer-brand-svg {
-      transform: scale(1.04);
-      filter: drop-shadow(0 0 10px rgba(229, 204, 160, 0.32));
-    }
-    .footer-nav {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 16px 28px;
-      font-size: 0.86rem;
-      color: #C2C9D6;
-    }
-    .footer-nav button:hover {
-      color: #E5CCA0;
-    }
-    @media (min-width: 900px) {
-      .footer-right {
-        display: flex;
-        flex-direction: column;
-        align-items: flex-end;
-        gap: 18px;
-      }
-    }
+    /* Footer */
+    .site-footer { background: #070D18; color: var(--on-navy-2); padding: 72px 0 36px; border-top: 1px solid var(--gold-line); }
+    .footer-top { display: grid; gap: 36px; padding-bottom: 40px; border-bottom: 1px solid var(--line-navy); }
+    @media (min-width: 900px) { .footer-top { grid-template-columns: 1fr 1fr; align-items: end; } }
+    .site-footer .brand { color: var(--on-navy); }
+    .footer-tag { margin-top: 16px; font-family: var(--font-head); font-weight: 500; font-size: 1.05rem; color: var(--on-navy); }
+    .footer-right { display: grid; gap: 14px; }
+    @media (min-width: 900px) { .footer-right { justify-items: end; text-align: right; } }
+    .footer-nav { display: flex; flex-wrap: wrap; gap: 10px 24px; font-size: 0.9rem; color: var(--on-navy); }
+    .footer-nav button:hover { color: var(--brass-soft); }
+    .footer-meta { font-size: 0.875rem; }
+    .site-footer .mail { color: var(--on-navy); border-bottom-color: var(--brass-soft); }
+    .site-footer .mail:hover { color: var(--brass-soft); }
     .footer-bottom {
       display: flex;
       flex-wrap: wrap;
-      align-items: center;
       justify-content: space-between;
-      gap: 16px;
-      padding-top: 28px;
-      font-family: var(--font-en);
-      font-size: 0.72rem;
-      letter-spacing: 0.2em;
-      color: #8490A5;
+      gap: 12px;
+      padding-top: 24px;
+      font-size: 0.8rem;
+    }
+    #back-to-top { color: var(--on-navy); }
+    #back-to-top:hover { color: var(--brass-soft); }
+
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition: none !important; animation: none !important; }
     }
   </style>
 </head>
 <body>
 
-  <!-- =====================================================================
-       SHARED BRAND SYMBOL MARK SVG DEFINITIONS
-       (Positioned offscreen instead of display:none so Chrome renders gradients)
-  ===================================================================== -->
   <svg aria-hidden="true" style="position:absolute; width:0; height:0; overflow:hidden; pointer-events:none;" xmlns="http://www.w3.org/2000/svg">
     <defs>
       <linearGradient id="credo-navy-grad" x1="10%" y1="5%" x2="90%" y2="95%">
@@ -1217,66 +827,28 @@
         <stop offset="55%" stop-color="#DFC48B"/>
         <stop offset="100%" stop-color="#B38E4C"/>
       </linearGradient>
-
       <symbol id="credo-mark" viewBox="0 0 220 220">
-        <!-- Upper C Arch (Deep Royal Midnight Navy + Fine Gold Rim) -->
-        <path
-          d="M 154 70 C 138 56 116 51 94 56 C 54 64 31 102 39 140 C 41 149 46 156 54 157 C 86 157 128 128 164 81 C 130 116 92 135 66 132 C 62 121 64 103 75 89 C 90 71 116 66 138 77 Z"
-          fill="url(#credo-navy-grad)"
-          stroke="rgba(223, 196, 139, 0.52)"
-          stroke-width="1.1"
-          stroke-linejoin="round"
-        />
-        <!-- Upper Arch Crescent Gold Edge -->
-        <path
-          d="M 65 130 C 60 106 72 78 96 63 C 109 55 123 53 135 55 C 119 54 102 60 88 73 C 72 88 65 110 65 130 Z"
-          fill="url(#credo-gold-grad)"
-        />
-        <!-- Lower Gold Ribbon (Upper Sweeping Orbit) -->
-        <path
-          d="M 45 162 C 56 182 72 197 92 204 C 83 190 88 176 105 162 C 130 142 156 112 178 72 C 152 108 117 142 84 156 C 69 162 56 164 45 162 Z"
-          fill="url(#credo-gold-grad)"
-        />
-        <!-- Lower Gold Ribbon (Bottom Embracing Orbit) -->
-        <path
-          d="M 178 72 C 158 118 134 153 108 172 C 96 181 95 193 106 202 C 122 212 149 208 168 193 C 173 189 178 184 182 178 C 163 193 138 195 122 187 C 116 184 116 177 123 170 C 147 148 166 114 178 72 Z"
-          fill="url(#credo-gold-grad)"
-        />
-        <!-- Lower-Right Navy Hook Terminal with Gold Edge -->
-        <path
-          d="M 123 177 C 137 175 151 167 161 155 L 183 173 C 169 187 145 192 126 184 C 121 182 120 178 123 177 Z"
-          fill="url(#credo-navy-grad)"
-          stroke="rgba(223, 196, 139, 0.52)"
-          stroke-width="1.1"
-          stroke-linejoin="round"
-        />
-        <!-- Upper-Right Sharp 8-Pointed Guiding Star -->
-        <polygon
-          points="185,18 189,45 204,33 192,48 216,52 192,56 204,71 189,59 185,84 181,59 166,71 178,56 156,52 178,48 166,33 181,45"
-          fill="url(#credo-star-grad)"
-        />
+        <path d="M 154 70 C 138 56 116 51 94 56 C 54 64 31 102 39 140 C 41 149 46 156 54 157 C 86 157 128 128 164 81 C 130 116 92 135 66 132 C 62 121 64 103 75 89 C 90 71 116 66 138 77 Z" fill="url(#credo-navy-grad)" stroke="rgba(223, 196, 139, 0.52)" stroke-width="1.1" stroke-linejoin="round"/>
+        <path d="M 65 130 C 60 106 72 78 96 63 C 109 55 123 53 135 55 C 119 54 102 60 88 73 C 72 88 65 110 65 130 Z" fill="url(#credo-gold-grad)"/>
+        <path d="M 45 162 C 56 182 72 197 92 204 C 83 190 88 176 105 162 C 130 142 156 112 178 72 C 152 108 117 142 84 156 C 69 162 56 164 45 162 Z" fill="url(#credo-gold-grad)"/>
+        <path d="M 178 72 C 158 118 134 153 108 172 C 96 181 95 193 106 202 C 122 212 149 208 168 193 C 173 189 178 184 182 178 C 163 193 138 195 122 187 C 116 184 116 177 123 170 C 147 148 166 114 178 72 Z" fill="url(#credo-gold-grad)"/>
+        <path d="M 123 177 C 137 175 151 167 161 155 L 183 173 C 169 187 145 192 126 184 C 121 182 120 178 123 177 Z" fill="url(#credo-navy-grad)" stroke="rgba(223, 196, 139, 0.52)" stroke-width="1.1" stroke-linejoin="round"/>
+        <polygon points="185,18 189,45 204,33 192,48 216,52 192,56 204,71 189,59 185,84 181,59 166,71 178,56 156,52 178,48 166,33 181,45" fill="url(#credo-star-grad)"/>
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
       </symbol>
     </defs>
   </svg>
 
-  <!-- Page Transition Curtain (Hidden by default) -->
-  <div id="transition-curtain" class="transition-curtain" aria-hidden="true">
-    <svg class="curtain-mark" viewBox="0 0 220 220" aria-hidden="true">
-      <use href="#credo-mark"></use>
-    </svg>
-  </div>
+  <div id="transition-curtain" class="transition-curtain" aria-hidden="true"></div>
 
-  <!-- =====================================================================
-       FIXED HEADER
-  ===================================================================== -->
   <header id="site-header">
     <div class="container header-inner">
-      <button type="button" class="brand-mark-btn" data-nav="page-top" aria-label="CREDO トップへ">
-        <svg class="brand-mark-svg" viewBox="0 0 220 220" role="img" aria-label="CREDO シンボルマーク">
-          <use href="#credo-mark"></use>
-        </svg>
+      <button type="button" class="brand" data-nav="page-top" aria-label="CREDO トップへ">
+        <svg viewBox="0 0 220 220" aria-hidden="true"><use href="#credo-mark"></use></svg>
+        <span class="brand-name">CREDO</span>
       </button>
-
       <nav class="desktop-nav" aria-label="メインナビゲーション">
         <button type="button" class="nav-link" data-nav="page-philosophy">理念</button>
         <button type="button" class="nav-link" data-nav="page-philosophy" data-scroll="section-5credos">5つの行動指針</button>
@@ -1284,870 +856,395 @@
         <button type="button" class="nav-link" data-nav="page-about">代表挨拶</button>
         <button type="button" class="nav-cta" data-nav="page-contact">お問い合わせ</button>
       </nav>
-
-      <button id="mobile-menu-open" type="button" class="menu-toggle-btn" aria-label="メニューを開く" aria-expanded="false">
-        <span class="menu-toggle-label">MENU</span>
-        <span class="menu-bars" aria-hidden="true">
-          <span></span>
-          <span></span>
-        </span>
+      <button id="mobile-menu-open" type="button" class="menu-toggle" aria-label="メニューを開く" aria-expanded="false">
+        <span>メニュー</span>
+        <span class="menu-bars" aria-hidden="true"><span></span><span></span><span></span></span>
       </button>
     </div>
   </header>
 
-  <!-- Mobile Drawer Menu -->
   <div id="mobile-menu" role="dialog" aria-modal="true" aria-label="モバイルナビゲーション">
-    <div style="display:flex; align-items:center; justify-content:space-between;">
-      <button type="button" class="brand-mark-btn" data-nav="page-top" aria-label="CREDO トップへ">
-        <svg class="brand-mark-svg" viewBox="0 0 220 220" aria-hidden="true">
-          <use href="#credo-mark"></use>
-        </svg>
+    <div class="mobile-menu-top">
+      <button type="button" class="brand" data-nav="page-top" aria-label="CREDO トップへ">
+        <svg viewBox="0 0 220 220" aria-hidden="true"><use href="#credo-mark"></use></svg>
+        <span class="brand-name">CREDO</span>
       </button>
-      <button id="mobile-menu-close" type="button" class="menu-toggle-btn" style="display:flex;" aria-label="メニューを閉じる">
-        <span class="menu-toggle-label">CLOSE</span>
-        <span style="font-size:1.35rem; line-height:1; color:#E5CCA0;">&times;</span>
-      </button>
+      <button id="mobile-menu-close" type="button" class="menu-toggle" aria-label="メニューを閉じる">閉じる <span aria-hidden="true" style="font-size:1.3rem; line-height:1;">&times;</span></button>
     </div>
-
     <nav class="mobile-menu-list">
-      <button type="button" class="mobile-menu-item" data-nav="page-top">
-        <span class="mobile-menu-ja">トップ</span>
-        <span class="mobile-menu-en">00 / TOP</span>
-      </button>
-      <button type="button" class="mobile-menu-item" data-nav="page-philosophy">
-        <span class="mobile-menu-ja">理念</span>
-        <span class="mobile-menu-en">01 / PHILOSOPHY</span>
-      </button>
-      <button type="button" class="mobile-menu-item" data-nav="page-philosophy" data-scroll="section-5credos">
-        <span class="mobile-menu-ja">5つの行動指針</span>
-        <span class="mobile-menu-en">02 / THE 5 CREDOS</span>
-      </button>
-      <button type="button" class="mobile-menu-item" data-nav="page-services">
-        <span class="mobile-menu-ja">事業内容</span>
-        <span class="mobile-menu-en">03 / SERVICES</span>
-      </button>
-      <button type="button" class="mobile-menu-item" data-nav="page-about">
-        <span class="mobile-menu-ja">代表挨拶</span>
-        <span class="mobile-menu-en">04 / ABOUT</span>
-      </button>
-      <button type="button" class="mobile-menu-item" data-nav="page-contact" style="color:#E5CCA0;">
-        <span class="mobile-menu-ja">無料相談・お問い合わせ</span>
-        <span class="mobile-menu-en">05 / CONTACT</span>
-      </button>
+      <button type="button" class="mobile-menu-item" data-nav="page-top">トップ</button>
+      <button type="button" class="mobile-menu-item" data-nav="page-philosophy">理念</button>
+      <button type="button" class="mobile-menu-item" data-nav="page-philosophy" data-scroll="section-5credos">5つの行動指針</button>
+      <button type="button" class="mobile-menu-item" data-nav="page-services">事業内容</button>
+      <button type="button" class="mobile-menu-item" data-nav="page-about">代表挨拶</button>
+      <button type="button" class="mobile-menu-item" data-nav="page-contact">無料相談・お問い合わせ</button>
     </nav>
-
-    <div style="font-size:0.75rem; color:#8490A5;">
-      <p class="font-en" style="letter-spacing:0.18em; color:#C9A96E; margin-bottom:4px;">CO-CREATE • RESPECT • ESCORT • DREAM • OPPORTUNITY</p>
-      <p>拠点：愛知県名古屋市（全国オンライン対応）</p>
-    </div>
+    <p class="mobile-menu-foot">拠点：愛知県名古屋市（全国オンライン対応）</p>
   </div>
 
-  <!-- =====================================================================
-       MAIN SPA VIEWS (5 PAGES)
-  ===================================================================== -->
   <main>
 
-    <!-- ===================================================================
-         PAGE 1: TOP (#page-top - Active by default)
-    =================================================================== -->
+    <!-- TOP -->
     <section id="page-top" class="page is-active">
 
-      <!-- HERO (Never opacity: 0) -->
-      <div class="hero-section">
-        <div class="container">
-          <div class="hero-meta">
-            <span class="eyebrow">CO-CREATE • RESPECT • ESCORT • DREAM • OPPORTUNITY</span>
-            <span class="font-en" style="font-size:0.72rem; letter-spacing:0.2em; color:#8490A5;">CREDO / LIFE PARTNER</span>
+      <div class="hero">
+        <div class="hero-copy">
+          <span class="label">ライフパートナー</span>
+          <h1 class="hero-title"><span class="line">共に挑み、</span><br><span class="line indent">まだ見ぬ景色へ導く。</span></h1>
+          <p class="hero-lead">
+            目先の利益ではなく、揺るぎない信頼を積み重ねる。キャリア・不動産・美容を通じて、あなたの挑戦に寄り添い、人生の基準をワンランク上のステージへと引き上げるライフパートナー。
+          </p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-primary" data-nav="page-contact">まずは無料で相談する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+            <button type="button" class="link" data-nav="page-philosophy" data-scroll="section-5credos">CREDOの行動指針を見る<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
           </div>
+        </div>
 
-          <div class="hero-grid">
-            <!-- Left Copy -->
-            <div class="hero-copy-wrap">
-              <div class="hero-vertical" aria-hidden="true">
-                <span class="hero-vertical-text writing-vertical">志・信条・約束</span>
-                <div class="scroll-track"></div>
-                <span class="eyebrow" style="font-size:0.62rem;">SCROLL</span>
-              </div>
+        <aside class="hero-panel" aria-label="CREDOの事業">
+          <div class="hero-panel-top">
+            <svg class="hero-mark" viewBox="0 0 220 220" role="img" aria-label="CREDO シンボルマーク"><use href="#credo-mark"></use></svg>
+            <p class="hero-vertical">志・信条・約束</p>
+          </div>
+          <div class="hero-index">
+            <button type="button" data-nav="page-services" data-scroll="service-01"><span class="hero-index-key">仕事</span><span class="hero-index-name">キャリア・<wbr>ライフプラン設計</span><span class="hero-index-go" aria-hidden="true">→</span></button>
+            <button type="button" data-nav="page-services" data-scroll="service-02"><span class="hero-index-key">住まい</span><span class="hero-index-name">不動産<wbr>コンサルティング</span><span class="hero-index-go" aria-hidden="true">→</span></button>
+            <button type="button" data-nav="page-services" data-scroll="service-03"><span class="hero-index-key">外見</span><span class="hero-index-name">美容・<wbr>外見ブランディング</span><span class="hero-index-go" aria-hidden="true">→</span></button>
+          </div>
+          <p class="hero-place">愛知県名古屋市拠点 ／ 全国オンライン対応</p>
+        </aside>
+      </div>
 
-              <div>
-                <span class="eyebrow">LIFE PARTNER</span>
-                <h1 class="hero-title">
-                  共に挑み、<br>まだ見ぬ景色へ導く。
-                </h1>
-                <p class="hero-lead">
-                  目先の利益ではなく、揺るぎない信頼を積み重ねる。キャリア・不動産・美容を通じて、あなたの挑戦に寄り添い、人生の基準をワンランク上のステージへと引き上げるライフパートナー。
-                </p>
-                <div class="hero-actions">
-                  <button type="button" class="btn btn-primary" data-nav="page-contact">
-                    <span>まずは無料で相談する</span>
-                    <span class="arrow-box" aria-hidden="true">
-                      <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                      <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
-                  </button>
-                  <button type="button" class="btn btn-outline" data-nav="page-philosophy" data-scroll="section-5credos">
-                    <span>CREDOの行動指針を見る</span>
-                    <span class="arrow-box" aria-hidden="true">
-                      <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                      <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    </span>
-                  </button>
-                </div>
-              </div>
-            </div>
+      <div class="section tone-white">
+        <div class="container digest">
+          <div>
+            <span class="label">私たちの理念</span>
+            <h2 class="digest-quote">届けてきた<em>『笑顔』</em>と<br><em>『ありがとう』</em>の数が、<br>私たちの価値になる。</h2>
+          </div>
+          <div class="digest-body">
+            <p class="copy">社名である「CREDO（クレド）」は、ラテン語で「志・信条・約束」を意味します。私たちが何よりも大切にしているのは、関わるすべての人との誠実な約束です。</p>
+            <p class="copy">「一人では辿り着けない場所へ、信頼できる伴走者と共に。」人生やビジネスの転機において、本当に必要なのは「商品を売る人」ではなく、あなたの未来を自分事として考え、同じ目線で挑み続けるパートナーです。</p>
+          </div>
+          <div class="digest-foot">
+            <button type="button" class="link" data-nav="page-philosophy">理念を詳しく見る<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          </div>
+        </div>
+      </div>
 
-            <!-- Right Visual: Geometric Compass Ring + Brand Symbol Mark -->
+      <div class="section tone-navy">
+        <div class="container">
+          <div class="section-head is-row">
             <div>
-              <div class="hero-visual-frame">
-                <svg viewBox="0 0 400 500" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg" aria-label="CREDO シンボルマーク アートワーク">
-                  <defs>
-                    <linearGradient id="heroBgGrad" x1="0" y1="0" x2="1" y2="1">
-                      <stop offset="0%" stop-color="#122544"/>
-                      <stop offset="100%" stop-color="#050B16"/>
-                    </linearGradient>
-                    <radialGradient id="heroStarAura" cx="50%" cy="50%" r="50%">
-                      <stop offset="0%" stop-color="rgba(229, 204, 160, 0.55)"/>
-                      <stop offset="55%" stop-color="rgba(201, 169, 110, 0.14)"/>
-                      <stop offset="100%" stop-color="rgba(201, 169, 110, 0)"/>
-                    </radialGradient>
-                  </defs>
-                  <rect width="400" height="500" fill="url(#heroBgGrad)"/>
-                  <!-- Architectural Hairlines -->
-                  <line x1="68" y1="0" x2="68" y2="500" stroke="rgba(201,169,110,0.12)" stroke-width="1"/>
-                  <line x1="332" y1="0" x2="332" y2="500" stroke="rgba(201,169,110,0.12)" stroke-width="1"/>
-                  <line x1="0" y1="106" x2="400" y2="106" stroke="rgba(201,169,110,0.12)" stroke-width="1"/>
-                  <line x1="0" y1="394" x2="400" y2="394" stroke="rgba(201,169,110,0.12)" stroke-width="1"/>
-                  <!-- Compass & Orbital Geometry -->
-                  <circle cx="200" cy="248" r="144" fill="none" stroke="rgba(201,169,110,0.22)" stroke-width="1"/>
-                  <circle cx="200" cy="248" r="118" fill="none" stroke="rgba(201,169,110,0.34)" stroke-width="1" stroke-dasharray="2 6"/>
-                  <path d="M 68 394 L 68 248 A 132 132 0 0 1 332 248 L 332 394" fill="none" stroke="rgba(201,169,110,0.26)" stroke-width="1"/>
-                  <line x1="200" y1="58" x2="200" y2="438" stroke="rgba(229,204,160,0.14)" stroke-width="1"/>
-                  <line x1="32" y1="248" x2="368" y2="248" stroke="rgba(229,204,160,0.14)" stroke-width="1"/>
-                  <!-- Breathing Starlight Glow aligned to the Mark's Star -->
-                  <circle class="hero-star-aura" cx="277" cy="184" r="46" fill="url(#heroStarAura)"/>
-                  <!-- Centered Brand Symbol Mark (No Text) -->
-                  <use href="#credo-mark" x="94" y="136" width="212" height="212"/>
-                </svg>
-              </div>
-              <div class="hero-visual-caption">
-                <span>NAGOYA / ONLINE</span>
-                <span style="color:#C9A96E;">SCROLL</span>
-              </div>
+              <span class="label">行動指針</span>
+              <h2 class="h2">CREDOを形づくる<br>5つの行動指針</h2>
             </div>
+            <p class="copy">頭文字の「C・R・E・D・O」に込められた5つの約束が、私たちのすべての判断と行動の基準です。</p>
+          </div>
+          <div class="credo-list">
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">C</span>
+              <div><p class="credo-word"><span class="latin">Co-create</span>共に</p><h3 class="credo-title">共に歩み、共に創る</h3></div>
+              <p class="credo-desc">利益より信頼。仲間やお客様と真摯に向き合い、同じ目線で共に挑み、共に夢を叶えます。</p>
+            </article>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">R</span>
+              <div><p class="credo-word"><span class="latin">Respect</span>尊重</p><h3 class="credo-title">敬意と感謝を軸に</h3></div>
+              <p class="credo-desc">家族と仲間を愛し、関わるすべての人を敬う。一人ひとりの価値観と人生を尊重します。</p>
+            </article>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">E</span>
+              <div><p class="credo-word"><span class="latin">Escort</span>伴走</p><h3 class="credo-title">理想の先へと導く</h3></div>
+              <p class="credo-desc">一人ひとりの挑戦に寄り添い、惜しみなく力を与える。プロとして目標達成まで伴走します。</p>
+            </article>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">D</span>
+              <div><p class="credo-word"><span class="latin">Dream</span>夢</p><h3 class="credo-title">挑戦する背中で語る</h3></div>
+              <p class="credo-desc">自ら大きな夢を描いて挑戦し続け、「自分もやってみたい」と思えるきっかけになり続けます。</p>
+            </article>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">O</span>
+              <div><p class="credo-word"><span class="latin">Opportunity</span>機会</p><h3 class="credo-title">価値ある機会を創る</h3></div>
+              <p class="credo-desc">人生をより良く変える機会を提供し、届けてきた『笑顔』と『ありがとう』を人生の価値にします。</p>
+            </article>
           </div>
         </div>
       </div>
 
-      <!-- PHILOSOPHY DIGEST -->
-      <div class="section bg-sub hairline-t">
-        <div class="container split-grid">
-          <div class="sticky-col reveal">
-            <span class="eyebrow">01 / PHILOSOPHY</span>
-            <p style="font-size:0.78rem; color:#8490A5; margin-top:8px;">私たちの理念</p>
-          </div>
-          <div class="reveal">
-            <h2 class="section-heading" style="margin-bottom:30px;">
-              届けてきた『笑顔』と<br>『ありがとう』の数が、<br>私たちの価値になる。
-            </h2>
-            <div class="body-copy" style="max-width:660px; margin-bottom:36px;">
-              <p>
-                社名である「CREDO（クレド）」は、ラテン語で「志・信条・約束」を意味します。私たちが何よりも大切にしているのは、関わるすべての人との誠実な約束です。
-              </p>
-              <p>
-                「一人では辿り着けない場所へ、信頼できる伴走者と共に。」人生やビジネスの転機において、本当に必要なのは「商品を売る人」ではなく、あなたの未来を自分事として考え、同じ目線で挑み続けるパートナーです。
-              </p>
-            </div>
-            <button type="button" class="text-link" data-nav="page-philosophy">
-              <span>理念を詳しく見る</span>
-              <span class="arrow-box" aria-hidden="true">
-                <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <!-- THE 5 CREDOS ACCORDION -->
-      <div class="section bg-base hairline-t">
+      <div class="section tone-warm">
         <div class="container">
-          <div class="split-grid" style="margin-bottom:52px; align-items:end;">
-            <div class="reveal">
-              <span class="eyebrow">02 / THE 5 CREDOS</span>
-              <h2 class="section-heading" style="margin-top:10px;">
-                CREDOを形づくる<br>5つの行動指針
-              </h2>
-            </div>
-            <div class="reveal" style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:20px;">
-              <p class="body-copy" style="max-width:480px;">
-                頭文字の「C・R・E・D・O」に込められた5つの約束が、私たちのすべての判断と行動の基準です。
-              </p>
-              <button type="button" class="text-link" data-nav="page-philosophy" data-scroll="section-5credos">
-                <span>VIEW ALL</span>
-                <span class="arrow-box" aria-hidden="true">
-                  <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
-              </button>
-            </div>
+          <div class="section-head">
+            <span class="label">事業内容</span>
+            <h2 class="h2">人生の選択肢を広げる<br>多角的サポート</h2>
+            <p class="copy">「仕事・住まい・外見」の3つの領域から、一人ひとりのライフステージに合わせた最適な提案を行います。</p>
           </div>
-
-          <div class="credo-list reveal" id="top-credo-accordion">
-            <!-- C -->
-            <div class="credo-item is-open" data-credo-item>
-              <div class="credo-head">
-                <span class="credo-initial">C</span>
-                <div>
-                  <span class="credo-sublabel">01 / CO-CREATE</span>
-                  <h3 class="credo-title">共に歩み、共に創る</h3>
-                </div>
-                <span class="credo-meaning">CO- / 共に</span>
-                <span class="credo-state" data-state-label>CLOSE</span>
-              </div>
-              <div class="credo-body">
-                <div class="credo-body-inner">
-                  <p class="credo-desc">利益より信頼。仲間やお客様と真摯に向き合い、同じ目線で共に挑み、共に夢を叶えます。</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- R -->
-            <div class="credo-item" data-credo-item>
-              <div class="credo-head">
-                <span class="credo-initial">R</span>
-                <div>
-                  <span class="credo-sublabel">02 / RESPECT</span>
-                  <h3 class="credo-title">敬意と感謝を軸に</h3>
-                </div>
-                <span class="credo-meaning">RESPECT / 尊重</span>
-                <span class="credo-state" data-state-label>OPEN</span>
-              </div>
-              <div class="credo-body">
-                <div class="credo-body-inner">
-                  <p class="credo-desc">家族と仲間を愛し、関わるすべての人を敬う。一人ひとりの価値観と人生を尊重します。</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- E -->
-            <div class="credo-item" data-credo-item>
-              <div class="credo-head">
-                <span class="credo-initial">E</span>
-                <div>
-                  <span class="credo-sublabel">03 / ESCORT</span>
-                  <h3 class="credo-title">理想の先へと導く</h3>
-                </div>
-                <span class="credo-meaning">ESCORT / 伴走</span>
-                <span class="credo-state" data-state-label>OPEN</span>
-              </div>
-              <div class="credo-body">
-                <div class="credo-body-inner">
-                  <p class="credo-desc">一人ひとりの挑戦に寄り添い、惜しみなく力を与える。プロとして目標達成まで伴走します。</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- D -->
-            <div class="credo-item" data-credo-item>
-              <div class="credo-head">
-                <span class="credo-initial">D</span>
-                <div>
-                  <span class="credo-sublabel">04 / DREAM</span>
-                  <h3 class="credo-title">挑戦する背中で語る</h3>
-                </div>
-                <span class="credo-meaning">DREAM / 夢</span>
-                <span class="credo-state" data-state-label>OPEN</span>
-              </div>
-              <div class="credo-body">
-                <div class="credo-body-inner">
-                  <p class="credo-desc">自ら大きな夢を描いて挑戦し続け、「自分もやってみたい」と思えるきっかけになり続けます。</p>
-                </div>
-              </div>
-            </div>
-
-            <!-- O -->
-            <div class="credo-item" data-credo-item>
-              <div class="credo-head">
-                <span class="credo-initial">O</span>
-                <div>
-                  <span class="credo-sublabel">05 / OPPORTUNITY</span>
-                  <h3 class="credo-title">価値ある機会を創る</h3>
-                </div>
-                <span class="credo-meaning">OPPORTUNITY / 機会</span>
-                <span class="credo-state" data-state-label>OPEN</span>
-              </div>
-              <div class="credo-body">
-                <div class="credo-body-inner">
-                  <p class="credo-desc">人生をより良く変える機会を提供し、届けてきた『笑顔』と『ありがとう』を人生の価値にします。</p>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- SERVICES 4 AREAS PREVIEW -->
-      <div class="section bg-sub hairline-t">
-        <div class="container">
-          <div class="split-grid" style="margin-bottom:52px; align-items:end;">
-            <div class="reveal">
-              <span class="eyebrow">03 / SERVICES</span>
-              <h2 class="section-heading" style="margin-top:10px;">
-                人生の選択肢を広げる<br>多角的サポート
-              </h2>
-            </div>
-            <div class="reveal">
-              <p class="body-copy">
-                「仕事・住まい・外見」の3つの領域から、一人ひとりのライフステージに合わせた最適な提案を行います。
-              </p>
-            </div>
-          </div>
-
-          <div class="services-preview-grid">
-            <!-- Left List -->
-            <div class="hairline-t reveal">
-              <button type="button" class="service-row is-active" data-service-idx="0" data-nav="page-services" data-scroll="service-01">
-                <div>
-                  <span class="eyebrow" style="font-size:0.68rem;">01 / CAREER &amp; LIFE PLANNING</span>
-                  <h3 class="service-row-title">キャリア・ライフプラン設計</h3>
-                  <p class="service-row-brief">理想の未来から逆算したキャリア形成・独立支援・家計や資産の最適化。</p>
-                </div>
-                <span class="arrow-box" style="margin-top:10px; color:#C9A96E;" aria-hidden="true">
-                  <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
-              </button>
-
-              <button type="button" class="service-row" data-service-idx="1" data-nav="page-services" data-scroll="service-02">
-                <div>
-                  <span class="eyebrow" style="font-size:0.68rem;">02 / REAL ESTATE CONSULTING</span>
-                  <h3 class="service-row-title">不動産コンサルティング</h3>
-                  <p class="service-row-brief">賃貸のお部屋探しからマイホーム購入、将来を見据えた資産形成まで。</p>
-                </div>
-                <span class="arrow-box" style="margin-top:10px; color:#C9A96E;" aria-hidden="true">
-                  <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
-              </button>
-
-              <button type="button" class="service-row" data-service-idx="2" data-nav="page-services" data-scroll="service-03">
-                <div>
-                  <span class="eyebrow" style="font-size:0.68rem;">03 / BEAUTY &amp; SELF-BRANDING</span>
-                  <h3 class="service-row-title">美容・外見ブランディング</h3>
-                  <p class="service-row-brief">スキンケア、脱毛、眉毛スタイリングなど清潔感と魅力を引き出すトータルケア。</p>
-                </div>
-                <span class="arrow-box" style="margin-top:10px; color:#C9A96E;" aria-hidden="true">
-                  <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                </span>
-              </button>
-
-              <div style="margin-top:36px;">
-                <button type="button" class="btn btn-outline" data-nav="page-services">
-                  <span>事業内容の詳細を見る</span>
-                  <span class="arrow-box" aria-hidden="true">
-                    <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  </span>
-                </button>
-              </div>
-            </div>
-
-            <!-- Right Crossfade Preview Card -->
-            <div class="sticky-col reveal">
-              <div class="service-visual-stage">
-                <div class="service-svg-slide is-active" data-slide-idx="0">
-                  <svg viewBox="0 0 320 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                    <circle cx="160" cy="200" r="110" fill="none" stroke="rgba(201,169,110,0.28)" stroke-width="1"/>
-                    <circle cx="160" cy="200" r="72" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="3 5"/>
-                    <line x1="160" y1="50" x2="160" y2="350" stroke="rgba(201,169,110,0.35)" stroke-width="1"/>
-                    <line x1="40" y1="200" x2="280" y2="200" stroke="rgba(201,169,110,0.35)" stroke-width="1"/>
-                    <polygon points="160,115 174,200 160,285 146,200" fill="none" stroke="#E5CCA0" stroke-width="1.2"/>
-                    <text x="160" y="382" text-anchor="middle" fill="#C9A96E" font-family="Cormorant Garamond, serif" font-size="11" letter-spacing="4">01 / CAREER</text>
-                  </svg>
-                </div>
-                <div class="service-svg-slide" data-slide-idx="1">
-                  <svg viewBox="0 0 320 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                    <rect x="65" y="110" width="110" height="210" fill="none" stroke="#C9A96E" stroke-width="1"/>
-                    <rect x="135" y="70" width="120" height="250" fill="none" stroke="rgba(229,204,160,0.58)" stroke-width="1"/>
-                    <line x1="40" y1="320" x2="280" y2="320" stroke="#C9A96E" stroke-width="1"/>
-                    <line x1="175" y1="70" x2="175" y2="320" stroke="rgba(201,169,110,0.24)" stroke-width="1"/>
-                    <line x1="135" y1="150" x2="255" y2="150" stroke="rgba(201,169,110,0.24)" stroke-width="1"/>
-                    <line x1="135" y1="230" x2="255" y2="230" stroke="rgba(201,169,110,0.24)" stroke-width="1"/>
-                    <text x="160" y="382" text-anchor="middle" fill="#C9A96E" font-family="Cormorant Garamond, serif" font-size="11" letter-spacing="4">02 / REAL ESTATE</text>
-                  </svg>
-                </div>
-                <div class="service-svg-slide" data-slide-idx="2">
-                  <svg viewBox="0 0 320 400" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                    <ellipse cx="160" cy="195" rx="76" ry="118" fill="none" stroke="#C9A96E" stroke-width="1"/>
-                    <ellipse cx="160" cy="195" rx="46" ry="88" fill="none" stroke="rgba(201,169,110,0.35)" stroke-width="1"/>
-                    <path d="M 84 195 Q 160 120 236 195 Q 160 270 84 195 Z" fill="none" stroke="#E5CCA0" stroke-width="1"/>
-                    <circle cx="160" cy="195" r="4" fill="#E5CCA0"/>
-                    <text x="160" y="382" text-anchor="middle" fill="#C9A96E" font-family="Cormorant Garamond, serif" font-size="11" letter-spacing="4">03 / BEAUTY</text>
-                  </svg>
-                </div>
-              </div>
-              <div class="service-visual-meta">
-                <p id="preview-caption-title" class="eyebrow" style="font-size:0.7rem;">01 / CAREER &amp; LIFE PLANNING</p>
-                <p id="preview-caption-text" style="font-size:0.84rem; color:#C2C9D6; margin-top:6px;">
-                  転職・独立・副業に向けたキャリア戦略立案と、ライフステージに合わせた資金計画を伴走サポートします。
-                </p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- REPRESENTATIVE DIGEST -->
-      <div class="section bg-base hairline-t">
-        <div class="container split-grid" style="align-items:center;">
-          <div class="reveal">
-            <div class="photo-frame">
-              <span class="eyebrow" style="margin-bottom:12px;">PHOTO AREA</span>
-              <span class="font-en" style="font-size:1.6rem; letter-spacing:0.16em;">TOMOYA SUZUKI</span>
-              <span style="width:40px; height:1px; background:var(--line-gold-strong); margin:18px 0;"></span>
-              <span style="font-size:0.76rem; color:#8490A5;">代表者ポートレート枠</span>
-            </div>
-          </div>
-          <div class="reveal">
-            <span class="eyebrow">04 / REPRESENTATIVE</span>
-            <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:14px; margin-top:10px;">
-              <h2 class="font-mincho" style="font-size:1.85rem; font-weight:400;">鈴木 智也</h2>
-              <span class="font-en" style="font-size:0.82rem; letter-spacing:0.2em; color:#8490A5;">TOMOYA SUZUKI</span>
-            </div>
-            <p style="font-size:0.8rem; color:#8490A5; margin-top:4px; margin-bottom:28px;">愛知県名古屋市拠点 / 全国オンライン対応</p>
-
-            <blockquote class="font-mincho" style="font-size:clamp(1.35rem, 2.3vw, 1.8rem); line-height:1.6; margin-bottom:24px;">
-              「誰と出会い、誰と挑むかで、<br>人生の景色は劇的に変わる。」
-            </blockquote>
-
-            <p class="body-copy" style="margin-bottom:32px;">
-              はじめまして。CREDO代表の鈴木智也です。私はこれまで多くの人々との出会いを通じて、「環境と信頼できる仲間の存在が、人の可能性をどこまでも広げる」ことを実感してきました。まずは小さな悩みや「こんな未来にしたい」という想いから、ぜひ気軽にお話ししましょう。
-            </p>
-
-            <button type="button" class="text-link" data-nav="page-about">
-              <span>代表挨拶・概要を読む</span>
-              <span class="arrow-box" aria-hidden="true">
-                <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
+          <div class="service-grid">
+            <button type="button" class="service-card" data-nav="page-services" data-scroll="service-01">
+              <span class="service-glyph" aria-hidden="true">働</span>
+              <h3>キャリア・<wbr>ライフプラン設計</h3>
+              <p>理想の未来から逆算したキャリア形成・独立支援・家計や資産の最適化。</p>
+              <span class="service-more">詳しく見る<svg aria-hidden="true"><use href="#arrow"></use></svg></span>
+            </button>
+            <button type="button" class="service-card" data-nav="page-services" data-scroll="service-02">
+              <span class="service-glyph" aria-hidden="true">住</span>
+              <h3>不動産<wbr>コンサルティング</h3>
+              <p>賃貸のお部屋探しからマイホーム購入、将来を見据えた資産形成まで。</p>
+              <span class="service-more">詳しく見る<svg aria-hidden="true"><use href="#arrow"></use></svg></span>
+            </button>
+            <button type="button" class="service-card" data-nav="page-services" data-scroll="service-03">
+              <span class="service-glyph" aria-hidden="true">美</span>
+              <h3>美容・<wbr>外見ブランディング</h3>
+              <p>スキンケア、脱毛、眉毛スタイリングなど清潔感と魅力を引き出すトータルケア。</p>
+              <span class="service-more">詳しく見る<svg aria-hidden="true"><use href="#arrow"></use></svg></span>
             </button>
           </div>
         </div>
       </div>
 
-      <!-- CONTACT CTA BAND -->
-      <div class="section bg-deep hairline-t">
-        <div class="container split-grid" style="align-items:end;">
-          <div class="reveal">
-            <span class="eyebrow">05 / CONTACT</span>
-            <h2 class="section-heading" style="margin-top:12px;">無料相談・お問い合わせ</h2>
+      <div class="section tone-white">
+        <div class="container profile">
+          <div class="plate" aria-hidden="true">
+            <svg viewBox="0 0 220 220"><use href="#credo-mark"></use></svg>
+            <p class="plate-role"><span class="latin">CREDO</span>株式会社CREDO 代表</p>
           </div>
-          <div class="reveal" style="display:flex; flex-wrap:wrap; align-items:flex-end; justify-content:space-between; gap:28px;">
-            <p class="body-copy" style="max-width:500px;">
-              キャリア・不動産・美容のご相談など、お気軽にお問い合わせください。名古屋での対面、またはZoomによる全国オンライン相談に対応しております。
-            </p>
-            <button type="button" class="btn btn-primary" data-nav="page-contact">
-              <span>まずは無料で相談する</span>
-              <span class="arrow-box" aria-hidden="true">
-                <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-              </span>
-            </button>
+          <div>
+            <span class="label">代表挨拶</span>
+            <div class="person">
+              <h2 class="person-name">鈴木 智也</h2>
+              <span class="person-en">Tomoya Suzuki</span>
+            </div>
+            <p class="person-meta">愛知県名古屋市拠点 ／ 全国オンライン対応</p>
+            <blockquote class="quote">「誰と出会い、誰と挑むかで、<br>人生の景色は劇的に変わる。」</blockquote>
+            <p class="copy" style="margin-bottom:28px;">はじめまして。CREDO代表の鈴木智也です。私はこれまで多くの人々との出会いを通じて、「環境と信頼できる仲間の存在が、人の可能性をどこまでも広げる」ことを実感してきました。まずは小さな悩みや「こんな未来にしたい」という想いから、ぜひ気軽にお話ししましょう。</p>
+            <button type="button" class="link" data-nav="page-about">代表挨拶・概要を読む<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
+          </div>
+        </div>
+      </div>
+
+      <div class="section tone-navy">
+        <div class="container cta">
+          <div>
+            <span class="label">お問い合わせ</span>
+            <h2 class="h2">無料相談・お問い合わせ</h2>
+            <p class="copy">キャリア・不動産・美容のご相談など、お気軽にお問い合わせください。名古屋での対面、またはZoomによる全国オンライン相談に対応しております。</p>
+          </div>
+          <div>
+            <button type="button" class="btn btn-primary" data-nav="page-contact">まずは無料で相談する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         PAGE 2: PHILOSOPHY & THE 5 CREDOS (#page-philosophy)
-    =================================================================== -->
+    <!-- PHILOSOPHY -->
     <section id="page-philosophy" class="page">
       <div class="page-header">
         <div class="container">
-          <span class="eyebrow">PHILOSOPHY / 理念</span>
-          <h1 class="page-title">理念・5つの行動指針</h1>
+          <span class="label">理念</span>
+          <h1 class="page-title">理念・<wbr>5つの行動指針</h1>
         </div>
       </div>
 
-      <div class="section bg-sub">
-        <div class="container split-grid">
-          <div class="sticky-col reveal">
-            <span class="eyebrow">PHILOSOPHY</span>
-            <p style="font-size:0.78rem; color:#8490A5; margin-top:8px;">CREDOの志・信条・約束</p>
+      <div class="section tone-white">
+        <div class="container split">
+          <div>
+            <span class="label">CREDOの志・信条・約束</span>
+            <h2 class="h2">届けてきた『笑顔』と<br>『ありがとう』の数が、<br>私たちの価値になる。</h2>
           </div>
-          <div class="reveal">
-            <h2 class="section-heading" style="margin-bottom:36px;">
-              届けてきた『笑顔』と<br>『ありがとう』の数が、<br>私たちの価値になる。
-            </h2>
-            <div class="body-copy" style="margin-bottom:48px;">
-              <p>
-                社名である「CREDO（クレド）」は、ラテン語で「志・信条・約束」を意味します。私たちが何よりも大切にしているのは、関わるすべての人との誠実な約束です。
-              </p>
-              <p class="font-mincho" style="font-size:1.15rem; color:#E5CCA0; padding-left:20px; border-left:1px solid #C9A96E;">
-                「一人では辿り着けない場所へ、信頼できる伴走者と共に。」
-              </p>
-              <p>
-                人生やビジネスの転機において、本当に必要なのは「商品を売る人」ではなく、あなたの未来を自分事として考え、同じ目線で挑み続けるパートナーです。
-              </p>
-              <p>
-                家族への感謝を忘れず、仲間を大切にし、一人ひとりの夢や挑戦に惜しみなく力を与えること。私たちが自ら挑戦し続ける背中を見せることで、「自分にもできる」「やってみたい」という一歩を踏み出すきっかけを創り出します。
-              </p>
+          <div>
+            <div class="copy">
+              <p>社名である「CREDO（クレド）」は、ラテン語で「志・信条・約束」を意味します。私たちが何よりも大切にしているのは、関わるすべての人との誠実な約束です。</p>
+              <p class="pull">「一人では辿り着けない場所へ、信頼できる伴走者と共に。」</p>
+              <p>人生やビジネスの転機において、本当に必要なのは「商品を売る人」ではなく、あなたの未来を自分事として考え、同じ目線で挑み続けるパートナーです。</p>
+              <p>家族への感謝を忘れず、仲間を大切にし、一人ひとりの夢や挑戦に惜しみなく力を与えること。私たちが自ら挑戦し続ける背中を見せることで、「自分にもできる」「やってみたい」という一歩を踏み出すきっかけを創り出します。</p>
             </div>
-
-            <dl class="def-table">
-              <div class="def-row">
-                <dt>屋号・ブランド</dt>
-                <dd class="font-en" style="font-size:1.35rem; letter-spacing:0.2em;">CREDO</dd>
-              </div>
-              <div class="def-row">
-                <dt>タグライン</dt>
-                <dd class="font-mincho" style="font-size:1.08rem;">共に挑み、まだ見ぬ景色へ導く。</dd>
-              </div>
+            <dl class="table" style="margin-top:40px;">
+              <div class="table-row"><dt>屋号・ブランド</dt><dd class="latin" style="font-size:1.25rem; letter-spacing:0.1em;">CREDO</dd></div>
+              <div class="table-row"><dt>タグライン</dt><dd style="font-family:var(--font-head); font-weight:600;">共に挑み、まだ見ぬ景色へ導く。</dd></div>
             </dl>
           </div>
         </div>
       </div>
 
-      <!-- THE 5 CREDOS FULL LIST -->
-      <div id="section-5credos" class="section bg-base hairline-t">
+      <div id="section-5credos" class="section tone-navy">
         <div class="container">
-          <div class="split-grid" style="margin-bottom:56px; align-items:end;">
-            <div class="reveal">
-              <span class="eyebrow">THE 5 CREDOS</span>
-              <h2 class="section-heading" style="margin-top:10px;">CREDOを形づくる<br>5つの行動指針</h2>
+          <div class="section-head is-row">
+            <div>
+              <span class="label">行動指針</span>
+              <h2 class="h2">CREDOを形づくる<br>5つの行動指針</h2>
             </div>
-            <div class="reveal">
-              <p class="body-copy">
-                頭文字の「C・R・E・D・O」に込められた5つの約束が、私たちのすべての判断と行動の基準です。
-              </p>
-            </div>
+            <p class="copy">頭文字の「C・R・E・D・O」に込められた5つの約束が、私たちのすべての判断と行動の基準です。</p>
           </div>
-
-          <div class="hairline-t">
-            <article class="credo-detail-row reveal">
-              <span class="credo-watermark" aria-hidden="true">C</span>
-              <div>
-                <span class="font-en" style="font-size:4.2rem; line-height:1; color:#C9A96E; display:block;">C</span>
-                <span class="eyebrow" style="margin-top:14px;">01 / CO-CREATE</span>
-              </div>
-              <div>
-                <span style="font-size:0.76rem; letter-spacing:0.14em; color:#8490A5; display:block; margin-bottom:6px;">CO- / 共に</span>
-                <h3 class="font-mincho" style="font-size:1.5rem; font-weight:400;">共に歩み、共に創る</h3>
-              </div>
-              <p class="body-copy">利益より信頼。仲間やお客様と真摯に向き合い、同じ目線で共に挑み、共に夢を叶えます。</p>
+          <div class="credo-list">
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">C</span>
+              <div><p class="credo-word"><span class="latin">Co-create</span>共に</p><h3 class="credo-title">共に歩み、共に創る</h3></div>
+              <p class="credo-desc">利益より信頼。仲間やお客様と真摯に向き合い、同じ目線で共に挑み、共に夢を叶えます。</p>
             </article>
-
-            <article class="credo-detail-row reveal">
-              <span class="credo-watermark" aria-hidden="true">R</span>
-              <div>
-                <span class="font-en" style="font-size:4.2rem; line-height:1; color:#C9A96E; display:block;">R</span>
-                <span class="eyebrow" style="margin-top:14px;">02 / RESPECT</span>
-              </div>
-              <div>
-                <span style="font-size:0.76rem; letter-spacing:0.14em; color:#8490A5; display:block; margin-bottom:6px;">RESPECT / 尊重</span>
-                <h3 class="font-mincho" style="font-size:1.5rem; font-weight:400;">敬意と感謝を軸に</h3>
-              </div>
-              <p class="body-copy">家族と仲間を愛し、関わるすべての人を敬う。一人ひとりの価値観と人生を尊重します。</p>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">R</span>
+              <div><p class="credo-word"><span class="latin">Respect</span>尊重</p><h3 class="credo-title">敬意と感謝を軸に</h3></div>
+              <p class="credo-desc">家族と仲間を愛し、関わるすべての人を敬う。一人ひとりの価値観と人生を尊重します。</p>
             </article>
-
-            <article class="credo-detail-row reveal">
-              <span class="credo-watermark" aria-hidden="true">E</span>
-              <div>
-                <span class="font-en" style="font-size:4.2rem; line-height:1; color:#C9A96E; display:block;">E</span>
-                <span class="eyebrow" style="margin-top:14px;">03 / ESCORT</span>
-              </div>
-              <div>
-                <span style="font-size:0.76rem; letter-spacing:0.14em; color:#8490A5; display:block; margin-bottom:6px;">ESCORT / 伴走</span>
-                <h3 class="font-mincho" style="font-size:1.5rem; font-weight:400;">理想の先へと導く</h3>
-              </div>
-              <p class="body-copy">一人ひとりの挑戦に寄り添い、惜しみなく力を与える。プロとして目標達成まで伴走します。</p>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">E</span>
+              <div><p class="credo-word"><span class="latin">Escort</span>伴走</p><h3 class="credo-title">理想の先へと導く</h3></div>
+              <p class="credo-desc">一人ひとりの挑戦に寄り添い、惜しみなく力を与える。プロとして目標達成まで伴走します。</p>
             </article>
-
-            <article class="credo-detail-row reveal">
-              <span class="credo-watermark" aria-hidden="true">D</span>
-              <div>
-                <span class="font-en" style="font-size:4.2rem; line-height:1; color:#C9A96E; display:block;">D</span>
-                <span class="eyebrow" style="margin-top:14px;">04 / DREAM</span>
-              </div>
-              <div>
-                <span style="font-size:0.76rem; letter-spacing:0.14em; color:#8490A5; display:block; margin-bottom:6px;">DREAM / 夢</span>
-                <h3 class="font-mincho" style="font-size:1.5rem; font-weight:400;">挑戦する背中で語る</h3>
-              </div>
-              <p class="body-copy">自ら大きな夢を描いて挑戦し続け、「自分もやってみたい」と思えるきっかけになり続けます。</p>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">D</span>
+              <div><p class="credo-word"><span class="latin">Dream</span>夢</p><h3 class="credo-title">挑戦する背中で語る</h3></div>
+              <p class="credo-desc">自ら大きな夢を描いて挑戦し続け、「自分もやってみたい」と思えるきっかけになり続けます。</p>
             </article>
-
-            <article class="credo-detail-row reveal">
-              <span class="credo-watermark" aria-hidden="true">O</span>
-              <div>
-                <span class="font-en" style="font-size:4.2rem; line-height:1; color:#C9A96E; display:block;">O</span>
-                <span class="eyebrow" style="margin-top:14px;">05 / OPPORTUNITY</span>
-              </div>
-              <div>
-                <span style="font-size:0.76rem; letter-spacing:0.14em; color:#8490A5; display:block; margin-bottom:6px;">OPPORTUNITY / 機会</span>
-                <h3 class="font-mincho" style="font-size:1.5rem; font-weight:400;">価値ある機会を創る</h3>
-              </div>
-              <p class="body-copy">人生をより良く変える機会を提供し、届けてきた『笑顔』と『ありがとう』を人生の価値にします。</p>
+            <article class="credo-item">
+              <span class="credo-letter" aria-hidden="true">O</span>
+              <div><p class="credo-word"><span class="latin">Opportunity</span>機会</p><h3 class="credo-title">価値ある機会を創る</h3></div>
+              <p class="credo-desc">人生をより良く変える機会を提供し、届けてきた『笑顔』と『ありがとう』を人生の価値にします。</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         PAGE 3: SERVICES (#page-services)
-    =================================================================== -->
+    <!-- SERVICES -->
     <section id="page-services" class="page">
       <div class="page-header">
         <div class="container">
-          <span class="eyebrow">SERVICES</span>
-          <h1 class="page-title">人生の選択肢を広げる多角的サポート</h1>
-          <p class="body-copy" style="max-width:620px; margin-top:20px;">
-            「仕事・住まい・外見」の3つの領域から、一人ひとりのライフステージに合わせた最適な提案を行います。
-          </p>
+          <span class="label">事業内容</span>
+          <h1 class="page-title">人生の選択肢を<wbr>広げる<wbr>多角的サポート</h1>
+          <p class="copy">「仕事・住まい・外見」の3つの領域から、一人ひとりのライフステージに合わせた最適な提案を行います。</p>
         </div>
       </div>
 
-      <div class="bg-sub">
+      <div class="tone-white">
         <div class="container">
-          <!-- 01 -->
-          <article id="service-01" class="service-detail-block reveal">
-            <div class="service-detail-text">
-              <span class="eyebrow">01 / CAREER &amp; LIFE PLANNING</span>
-              <h2 class="section-heading" style="margin-top:10px; margin-bottom:20px;">キャリア・ライフプラン設計</h2>
-              <p class="body-copy">
-                「今の働き方でいいのか」「将来に向けて何から始めるべきか」という悩みに対し、理想の未来から逆算したキャリア形成・独立支援・家計や資産の最適化を伴走サポートします。
-              </p>
-              <ul class="service-bullet-list">
+          <article id="service-01" class="service-detail">
+            <div>
+              <span class="service-glyph" aria-hidden="true">働</span>
+              <h2 class="h2">キャリア・<wbr>ライフプラン設計</h2>
+            </div>
+            <div>
+              <p class="copy">「今の働き方でいいのか」「将来に向けて何から始めるべきか」という悩みに対し、理想の未来から逆算したキャリア形成・独立支援・家計や資産の最適化を伴走サポートします。</p>
+              <ul class="points">
                 <li>転職・独立・副業に向けたキャリア戦略立案</li>
                 <li>ライフステージに合わせた資金計画・固定費見直し</li>
               </ul>
-              <div style="margin-top:32px;">
-                <button type="button" class="btn btn-outline" data-consult-select="キャリア・ライフプラン設計">
-                  <span>この内容で無料相談する</span>
-                  <span class="arrow-box" aria-hidden="true">
-                    <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div class="service-detail-art">
-              <svg viewBox="0 0 320 240" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="160" cy="120" r="82" fill="none" stroke="rgba(201,169,110,0.28)" stroke-width="1"/>
-                <circle cx="160" cy="120" r="52" fill="none" stroke="#C9A96E" stroke-width="1" stroke-dasharray="3 4"/>
-                <line x1="50" y1="120" x2="270" y2="120" stroke="rgba(201,169,110,0.3)" stroke-width="1"/>
-                <line x1="160" y1="20" x2="160" y2="220" stroke="rgba(201,169,110,0.3)" stroke-width="1"/>
-                <polygon points="160,55 170,120 160,185 150,120" fill="none" stroke="#E5CCA0" stroke-width="1.2"/>
-              </svg>
+              <button type="button" class="btn btn-outline" data-consult-select="キャリア・ライフプラン設計">この内容で無料相談する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
             </div>
           </article>
 
-          <!-- 02 -->
-          <article id="service-02" class="service-detail-block is-reversed reveal">
-            <div class="service-detail-text">
-              <span class="eyebrow">02 / REAL ESTATE CONSULTING</span>
-              <h2 class="section-heading" style="margin-top:10px; margin-bottom:20px;">不動産コンサルティング</h2>
-              <p class="body-copy">
-                住まいは日々のパフォーマンスと幸福度を決める重要な土台です。賃貸のお部屋探しからマイホーム購入、将来を見据えた資産形成まで、お客様目線でベストな物件をご提案します。
-              </p>
-              <ul class="service-bullet-list">
+          <article id="service-02" class="service-detail">
+            <div>
+              <span class="service-glyph" aria-hidden="true">住</span>
+              <h2 class="h2">不動産<wbr>コンサルティング</h2>
+            </div>
+            <div>
+              <p class="copy">住まいは日々のパフォーマンスと幸福度を決める重要な土台です。賃貸のお部屋探しからマイホーム購入、将来を見据えた資産形成まで、お客様目線でベストな物件をご提案します。</p>
+              <ul class="points">
                 <li>ライフスタイルに寄り添う賃貸・売買仲介</li>
                 <li>初期費用・条件交渉の徹底サポート</li>
               </ul>
-              <div style="margin-top:32px;">
-                <button type="button" class="btn btn-outline" data-consult-select="不動産コンサルティング">
-                  <span>この内容で無料相談する</span>
-                  <span class="arrow-box" aria-hidden="true">
-                    <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div class="service-detail-art">
-              <svg viewBox="0 0 320 240" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <rect x="65" y="65" width="100" height="135" fill="none" stroke="#C9A96E" stroke-width="1"/>
-                <rect x="130" y="35" width="120" height="165" fill="none" stroke="#E5CCA0" stroke-width="1"/>
-                <line x1="40" y1="200" x2="280" y2="200" stroke="#C9A96E" stroke-width="1"/>
-                <line x1="130" y1="95" x2="250" y2="95" stroke="rgba(201,169,110,0.28)" stroke-width="1"/>
-                <line x1="130" y1="148" x2="250" y2="148" stroke="rgba(201,169,110,0.28)" stroke-width="1"/>
-              </svg>
+              <button type="button" class="btn btn-outline" data-consult-select="不動産コンサルティング">この内容で無料相談する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
             </div>
           </article>
 
-          <!-- 03 -->
-          <article id="service-03" class="service-detail-block reveal" style="border-bottom:none;">
-            <div class="service-detail-text">
-              <span class="eyebrow">03 / BEAUTY &amp; SELF-BRANDING</span>
-              <h2 class="section-heading" style="margin-top:10px; margin-bottom:20px;">美容・外見ブランディング</h2>
-              <p class="body-copy">
-                外見が変われば自信が生まれ、出会いやビジネスチャンスが大きく広がります。スキンケア、脱毛、眉毛スタイリングなど、清潔感と魅力を最大限に引き出すトータルケアを提案します。
-              </p>
-              <ul class="service-bullet-list">
+          <article id="service-03" class="service-detail">
+            <div>
+              <span class="service-glyph" aria-hidden="true">美</span>
+              <h2 class="h2">美容・<wbr>外見ブランディング</h2>
+            </div>
+            <div>
+              <p class="copy">外見が変われば自信が生まれ、出会いやビジネスチャンスが大きく広がります。スキンケア、脱毛、眉毛スタイリングなど、清潔感と魅力を最大限に引き出すトータルケアを提案します。</p>
+              <ul class="points">
                 <li>第一印象を高めるメンズ・レディース美容提案</li>
                 <li>一人ひとりの肌質・骨格に合わせたケア設計</li>
               </ul>
-              <div style="margin-top:32px;">
-                <button type="button" class="btn btn-outline" data-consult-select="美容・外見ブランディング">
-                  <span>この内容で無料相談する</span>
-                  <span class="arrow-box" aria-hidden="true">
-                    <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  </span>
-                </button>
-              </div>
-            </div>
-            <div class="service-detail-art">
-              <svg viewBox="0 0 320 240" width="100%" height="100%" xmlns="http://www.w3.org/2000/svg">
-                <ellipse cx="160" cy="120" rx="58" ry="86" fill="none" stroke="#C9A96E" stroke-width="1"/>
-                <path d="M 88 120 Q 160 58 232 120 Q 160 182 88 120 Z" fill="none" stroke="#E5CCA0" stroke-width="1"/>
-                <circle cx="160" cy="120" r="3.5" fill="#E5CCA0"/>
-              </svg>
+              <button type="button" class="btn btn-outline" data-consult-select="美容・外見ブランディング">この内容で無料相談する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
             </div>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         PAGE 4: ABOUT (#page-about)
-    =================================================================== -->
+    <!-- ABOUT -->
     <section id="page-about" class="page">
       <div class="page-header">
         <div class="container">
-          <span class="eyebrow">REPRESENTATIVE / PROFILE</span>
-          <h1 class="page-title">代表挨拶・ブランド概要</h1>
+          <span class="label">代表挨拶</span>
+          <h1 class="page-title">代表挨拶・<wbr>ブランド概要</h1>
         </div>
       </div>
 
-      <div class="section bg-sub">
-        <div class="container split-grid">
-          <div class="sticky-col reveal">
-            <div class="photo-frame">
-              <span class="eyebrow" style="margin-bottom:12px;">PHOTO AREA</span>
-              <span class="font-en" style="font-size:1.65rem; letter-spacing:0.16em;">TOMOYA SUZUKI</span>
-              <span style="width:40px; height:1px; background:var(--line-gold-strong); margin:18px 0;"></span>
-              <span style="font-size:0.76rem; color:#8490A5;">代表者ポートレート写真エリア（4:5）</span>
-            </div>
-            <div style="margin-top:20px;">
-              <span class="eyebrow" style="font-size:0.68rem;">REPRESENTATIVE</span>
-              <div style="display:flex; flex-wrap:wrap; align-items:baseline; gap:12px; margin-top:4px;">
-                <p class="font-mincho" style="font-size:1.35rem;">鈴木 智也</p>
-                <p class="font-en" style="font-size:0.78rem; letter-spacing:0.2em; color:#8490A5;">TOMOYA SUZUKI</p>
-              </div>
-              <p style="font-size:0.78rem; color:#8490A5; margin-top:4px;">愛知県名古屋市拠点 / 全国オンライン対応</p>
-            </div>
+      <div class="section tone-white">
+        <div class="container profile" style="align-items:start;">
+          <div class="plate">
+            <svg viewBox="0 0 220 220" aria-hidden="true"><use href="#credo-mark"></use></svg>
+            <p class="plate-role"><span class="latin">Tomoya Suzuki</span>愛知県名古屋市拠点<br>全国オンライン対応</p>
           </div>
-
-          <div class="reveal">
-            <span class="eyebrow">MESSAGE</span>
-            <h2 class="section-heading" style="margin-top:12px; margin-bottom:32px;">
-              「誰と出会い、誰と挑むかで、<br>人生の景色は劇的に変わる。」
-            </h2>
-            <div class="body-copy">
+          <div>
+            <span class="label">メッセージ</span>
+            <h2 class="quote" style="margin-top:14px;">「誰と出会い、誰と挑むかで、<br>人生の景色は劇的に変わる。」</h2>
+            <div class="copy">
               <p>はじめまして。CREDO代表の鈴木智也です。</p>
-              <p>
-                私はこれまで多くの人々との出会いを通じて、「環境と信頼できる仲間の存在が、人の可能性をどこまでも広げる」ことを実感してきました。
-              </p>
-              <p>
-                家族への感謝を胸に、関わるすべての人の夢や挑戦に本気で寄り添うこと。そして、私自身が誰よりも挑戦し続けることで、あなたにとって「新しい景色を見るきっかけ」でありたいと願っています。
-              </p>
-              <p>
-                まずは小さな悩みや「こんな未来にしたい」という想いから、ぜひ気軽にお話ししましょう。
-              </p>
+              <p>私はこれまで多くの人々との出会いを通じて、「環境と信頼できる仲間の存在が、人の可能性をどこまでも広げる」ことを実感してきました。</p>
+              <p>家族への感謝を胸に、関わるすべての人の夢や挑戦に本気で寄り添うこと。そして、私自身が誰よりも挑戦し続けることで、あなたにとって「新しい景色を見るきっかけ」でありたいと願っています。</p>
+              <p>まずは小さな悩みや「こんな未来にしたい」という想いから、ぜひ気軽にお話ししましょう。</p>
             </div>
-            <div style="margin-top:40px; text-align:right;">
-              <p style="font-size:0.78rem; color:#8490A5; margin-bottom:4px;">株式会社CREDO 代表</p>
-              <p class="font-mincho" style="font-size:1.35rem; letter-spacing:0.16em;">鈴木 智也</p>
-            </div>
+            <p class="sign"><small>株式会社CREDO 代表</small><span>鈴木 智也</span></p>
           </div>
         </div>
       </div>
 
-      <!-- Brand Overview -->
-      <div class="section bg-base hairline-t">
-        <div class="container split-grid">
-          <div class="reveal">
-            <span class="eyebrow">OVERVIEW</span>
-            <h2 class="section-heading" style="margin-top:10px;">ブランド概要</h2>
+      <div class="section">
+        <div class="container split">
+          <div>
+            <span class="label">概要</span>
+            <h2 class="h2">ブランド概要</h2>
           </div>
-          <div class="reveal">
-            <dl class="def-table">
-              <div class="def-row">
-                <dt>屋号・ブランド</dt>
-                <dd>CREDO / 株式会社CREDO</dd>
-              </div>
-              <div class="def-row">
-                <dt>代表</dt>
-                <dd>鈴木 智也（TOMOYA SUZUKI）</dd>
-              </div>
-              <div class="def-row">
-                <dt>拠点</dt>
-                <dd>愛知県名古屋市（全国オンライン対応）</dd>
-              </div>
-              <div class="def-row">
-                <dt>メール</dt>
-                <dd><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="contact-mail">tomoyasuzukinogizaka@gmail.com</a></dd>
-              </div>
-              <div class="def-row">
-                <dt>事業内容</dt>
-                <dd>キャリア・ライフプラン設計 / 不動産コンサルティング / 美容・外見ブランディング</dd>
-              </div>
-            </dl>
-          </div>
+          <dl class="table">
+            <div class="table-row"><dt>屋号・ブランド</dt><dd>CREDO / 株式会社CREDO</dd></div>
+            <div class="table-row"><dt>代表</dt><dd>鈴木 智也（Tomoya Suzuki）</dd></div>
+            <div class="table-row"><dt>拠点</dt><dd>愛知県名古屋市（全国オンライン対応）</dd></div>
+            <div class="table-row"><dt>メール</dt><dd><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="mail">tomoyasuzukinogizaka@gmail.com</a></dd></div>
+            <div class="table-row"><dt>事業内容</dt><dd>キャリア・ライフプラン設計 / 不動産コンサルティング / 美容・外見ブランディング</dd></div>
+          </dl>
         </div>
       </div>
     </section>
 
-    <!-- ===================================================================
-         PAGE 5: CONTACT (#page-contact)
-    =================================================================== -->
+    <!-- CONTACT -->
     <section id="page-contact" class="page">
       <div class="page-header">
         <div class="container">
-          <span class="eyebrow">CONTACT</span>
-          <h1 class="page-title">無料相談・お問い合わせ</h1>
-          <p class="body-copy" style="max-width:620px; margin-top:18px;">
-            キャリア・不動産・美容のご相談など、お気軽にお問い合わせください。名古屋での対面、またはZoomによる全国オンライン相談に対応しております。
-          </p>
+          <span class="label">お問い合わせ</span>
+          <h1 class="page-title">無料相談・<wbr>お問い合わせ</h1>
+          <p class="copy">キャリア・不動産・美容のご相談など、お気軽にお問い合わせください。名古屋での対面、またはZoomによる全国オンライン相談に対応しております。</p>
         </div>
       </div>
 
-      <div class="section bg-sub">
-        <div class="container split-grid">
-          <div class="reveal">
-            <span class="eyebrow">INFORMATION</span>
-            <div class="body-copy" style="margin-top:16px; font-size:0.88rem;">
+      <div class="section">
+        <div class="container contact">
+          <div class="contact-info">
+            <span class="label">ご案内</span>
+            <div class="copy" style="margin-top:14px;">
               <p>通常2営業日以内に、ご入力いただいたメールアドレス宛にご返信いたします。</p>
               <p>「まだ具体的な相談内容が固まっていない」という段階でも問題ございません。まずは現在のお気持ちをお聞かせください。</p>
             </div>
-            <div class="hairline-t" style="margin-top:28px; padding-top:20px; font-size:0.82rem; color:#8490A5;">
-              <p class="eyebrow" style="font-size:0.68rem; margin-bottom:4px;">LOCATION</p>
-              <p style="color:#F4F1EA;">愛知県名古屋市（全国オンライン対応）</p>
-            </div>
-            <div class="hairline-t" style="margin-top:20px; padding-top:20px; font-size:0.82rem; color:#8490A5;">
-              <p class="eyebrow" style="font-size:0.68rem; margin-bottom:4px;">EMAIL</p>
-              <p><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="contact-mail">tomoyasuzukinogizaka@gmail.com</a></p>
-            </div>
+            <dl class="table">
+              <div class="table-row"><dt>拠点</dt><dd>愛知県名古屋市（全国オンライン対応）</dd></div>
+              <div class="table-row"><dt>メール</dt><dd><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="mail">tomoyasuzukinogizaka@gmail.com</a></dd></div>
+            </dl>
           </div>
 
-          <div class="reveal">
+          <div class="form-card">
             <form id="contact-form" novalidate>
-              <div id="form-error" class="form-error">
-                必須項目（お名前・有効なメールアドレス・メッセージ）をご確認のうえ、正しく入力してください。
-              </div>
+              <div id="form-error" class="form-error" role="alert">必須項目（お名前・有効なメールアドレス・メッセージ）をご確認のうえ、正しく入力してください。</div>
 
               <div class="form-group">
                 <label for="f-name" class="form-label">お名前<span class="req">*</span></label>
                 <input id="f-name" name="name" type="text" required placeholder="例：山田 太郎" class="form-control">
               </div>
-
               <div class="form-group">
                 <label for="f-email" class="form-label">メールアドレス<span class="req">*</span></label>
                 <input id="f-email" name="email" type="email" required placeholder="example@domain.com" class="form-control">
               </div>
-
               <div class="form-group">
                 <label for="f-topic" class="form-label">ご相談内容</label>
                 <select id="f-topic" name="topic" class="form-control">
@@ -2157,54 +1254,29 @@
                   <option value="その他・複合的なご相談">その他・複合的なご相談</option>
                 </select>
               </div>
-
-              <div class="form-group">
-                <span class="form-label">ご希望の相談方法</span>
-                <div class="radio-card-grid">
-                  <label class="radio-card">
-                    <input type="radio" name="method" value="名古屋での対面">
-                    <span class="radio-card-box">名古屋での対面</span>
-                  </label>
-                  <label class="radio-card">
-                    <input type="radio" name="method" value="Zoomオンライン" checked>
-                    <span class="radio-card-box">Zoomオンライン</span>
-                  </label>
-                  <label class="radio-card">
-                    <input type="radio" name="method" value="どちらでも可">
-                    <span class="radio-card-box">どちらでも可</span>
-                  </label>
+              <div class="form-group" role="radiogroup" aria-labelledby="f-method-label">
+                <span id="f-method-label" class="form-label">ご希望の相談方法</span>
+                <div class="radio-grid">
+                  <label class="radio"><input type="radio" name="method" value="名古屋での対面"><span>名古屋での対面</span></label>
+                  <label class="radio"><input type="radio" name="method" value="Zoomオンライン" checked><span>Zoomオンライン</span></label>
+                  <label class="radio"><input type="radio" name="method" value="どちらでも可"><span>どちらでも可</span></label>
                 </div>
               </div>
-
               <div class="form-group">
                 <label for="f-message" class="form-label">メッセージ・ご相談詳細<span class="req">*</span></label>
-                <textarea id="f-message" name="message" rows="5" required placeholder="現在の状況や、ご相談したい内容をご自由にご記入ください。" class="form-control" style="resize:vertical;"></textarea>
+                <textarea id="f-message" name="message" rows="5" required placeholder="現在の状況や、ご相談したい内容をご自由にご記入ください。" class="form-control"></textarea>
               </div>
-
-              <div style="margin-top:40px;">
-                <button type="submit" class="btn btn-primary" style="min-width:260px;">
-                  <span>この内容で送信する</span>
-                  <span class="arrow-box" aria-hidden="true">
-                    <svg class="arrow-1" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                    <svg class="arrow-2" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-                  </span>
-                </button>
-              </div>
+              <button type="submit" class="btn btn-primary" style="margin-top:8px;">この内容で送信する<svg aria-hidden="true"><use href="#arrow"></use></svg></button>
             </form>
 
-            <!-- Thanks Screen -->
             <div id="contact-thanks" style="display:none;">
-              <span class="eyebrow">THANK YOU</span>
-              <h2 class="section-heading" style="margin-top:12px; margin-bottom:20px;">
-                お問い合わせを承りました。
-              </h2>
-              <p class="body-copy" style="margin-bottom:28px;">
-                ご連絡いただき誠にありがとうございます。内容を確認のうえ、通常2営業日以内にご入力いただいたメールアドレスへご連絡いたします。
-              </p>
-              <div id="thanks-summary" class="hairline-all" style="padding:24px; background:#081224; font-size:0.88rem; color:#C2C9D6; margin-bottom:36px;"></div>
-              <div style="display:flex; flex-wrap:wrap; gap:16px;">
+              <span class="label">送信完了</span>
+              <h2 class="h2" style="margin-bottom:16px;">お問い合わせを<wbr>承りました。</h2>
+              <p class="copy">ご連絡いただき誠にありがとうございます。内容を確認のうえ、通常2営業日以内にご入力いただいたメールアドレスへご連絡いたします。</p>
+              <div id="thanks-summary" class="summary"></div>
+              <div class="actions">
                 <button id="contact-reset" type="button" class="btn btn-outline">フォームへ戻る</button>
-                <button type="button" class="btn btn-primary" data-nav="page-top">TOPへ戻る</button>
+                <button type="button" class="btn btn-primary" data-nav="page-top">トップへ戻る</button>
               </div>
             </div>
           </div>
@@ -2214,22 +1286,16 @@
 
   </main>
 
-  <!-- =====================================================================
-       COMMON FOOTER
-  ===================================================================== -->
   <footer class="site-footer">
     <div class="container">
       <div class="footer-top">
         <div>
-          <button type="button" class="footer-brand-btn" data-nav="page-top" aria-label="CREDO トップへ">
-            <svg class="footer-brand-svg" viewBox="0 0 220 220" role="img" aria-label="CREDO シンボルマーク">
-              <use href="#credo-mark"></use>
-            </svg>
+          <button type="button" class="brand" data-nav="page-top" aria-label="CREDO トップへ">
+            <svg viewBox="0 0 220 220" aria-hidden="true"><use href="#credo-mark"></use></svg>
+            <span class="brand-name">CREDO</span>
           </button>
-          <p class="font-mincho" style="margin-top:18px; font-size:1.05rem; color:#F4F1EA;">共に挑み、まだ見ぬ景色へ導く。</p>
-          <p class="eyebrow" style="margin-top:12px; font-size:0.68rem;">CO-CREATE • RESPECT • ESCORT • DREAM • OPPORTUNITY</p>
+          <p class="footer-tag">共に挑み、まだ見ぬ景色へ導く。</p>
         </div>
-
         <div class="footer-right">
           <nav class="footer-nav" aria-label="フッターナビゲーション">
             <button type="button" data-nav="page-philosophy">理念</button>
@@ -2238,21 +1304,16 @@
             <button type="button" data-nav="page-about">代表挨拶</button>
             <button type="button" data-nav="page-contact">お問い合わせ</button>
           </nav>
-          <p style="font-size:0.8rem; color:#8490A5;">拠点：愛知県名古屋市（全国オンライン対応）</p>
-          <p style="font-size:0.8rem;"><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="contact-mail">tomoyasuzukinogizaka@gmail.com</a></p>
+          <p class="footer-meta">拠点：愛知県名古屋市（全国オンライン対応）<br><a href="mailto:tomoyasuzukinogizaka@gmail.com" class="mail">tomoyasuzukinogizaka@gmail.com</a></p>
         </div>
       </div>
-
       <div class="footer-bottom">
         <p>&copy; CREDO All Rights Reserved.</p>
-        <button id="back-to-top" type="button" style="color:#C9A96E; letter-spacing:0.24em;">BACK TO TOP</button>
+        <button id="back-to-top" type="button">ページの先頭へ ↑</button>
       </div>
     </div>
   </footer>
 
-  <!-- =====================================================================
-       VANILLA JAVASCRIPT (ZERO EXTERNAL DEPENDENCIES, FILE:// SAFE)
-  ===================================================================== -->
   <script>
     (function () {
       'use strict';
@@ -2263,179 +1324,15 @@
       var mobileMenu = document.getElementById('mobile-menu');
       var mobileOpenBtn = document.getElementById('mobile-menu-open');
       var mobileCloseBtn = document.getElementById('mobile-menu-close');
-
       var currentPageId = 'page-top';
       var isTransitioning = false;
-      var revealObserver = null;
 
-      /* -------------------------------------------------------------------
-         1. Header Scroll Effect
-      ------------------------------------------------------------------- */
       function updateHeaderScroll() {
-        if (window.scrollY > 24) {
-          header.classList.add('is-scrolled');
-        } else {
-          header.classList.remove('is-scrolled');
-        }
+        header.classList.toggle('is-scrolled', window.scrollY > 8);
       }
       window.addEventListener('scroll', updateHeaderScroll, { passive: true });
       updateHeaderScroll();
 
-      /* -------------------------------------------------------------------
-         2. Scroll Reveal (Guaranteed Visibility with Immediate Check & Fallback)
-      ------------------------------------------------------------------- */
-      function checkVisibleReveals() {
-        var activePage = document.querySelector('.page.is-active');
-        if (!activePage) return;
-        var els = activePage.querySelectorAll('.reveal:not(.is-visible)');
-        var vh = window.innerHeight || document.documentElement.clientHeight;
-        els.forEach(function (el) {
-          var rect = el.getBoundingClientRect();
-          if (rect.top < vh * 0.96) {
-            el.classList.add('is-visible');
-          }
-        });
-      }
-
-      function initReveals() {
-        if (revealObserver) {
-          revealObserver.disconnect();
-          revealObserver = null;
-        }
-        var activePage = document.querySelector('.page.is-active');
-        if (!activePage) return;
-
-        var targets = activePage.querySelectorAll('.reveal');
-        if ('IntersectionObserver' in window) {
-          revealObserver = new IntersectionObserver(function (entries) {
-            entries.forEach(function (entry) {
-              if (entry.isIntersecting) {
-                entry.target.classList.add('is-visible');
-                revealObserver.unobserve(entry.target);
-              }
-            });
-          }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
-
-          targets.forEach(function (el) {
-            if (!el.classList.contains('is-visible')) {
-              revealObserver.observe(el);
-            }
-          });
-        } else {
-          targets.forEach(function (el) {
-            el.classList.add('is-visible');
-          });
-        }
-
-        // Immediate viewport check + safety fallback
-        checkVisibleReveals();
-        setTimeout(checkVisibleReveals, 180);
-      }
-
-      window.addEventListener('scroll', checkVisibleReveals, { passive: true });
-      initReveals();
-
-      /* -------------------------------------------------------------------
-         3. SPA Navigation (Pure JS, No history.pushState)
-      ------------------------------------------------------------------- */
-      function updateActiveNav(pageId, scrollTargetId) {
-        var navButtons = document.querySelectorAll('#site-header .nav-link, #site-header .nav-cta');
-        navButtons.forEach(function (btn) {
-          var targetP = btn.getAttribute('data-nav');
-          var targetS = btn.getAttribute('data-scroll') || null;
-          var isMatch = (targetP === pageId && targetS === scrollTargetId) || (targetP === pageId && !scrollTargetId && !targetS);
-          btn.classList.toggle('is-current', isMatch);
-        });
-      }
-
-      function scrollToTarget(scrollTargetId) {
-        if (scrollTargetId) {
-          var targetEl = document.getElementById(scrollTargetId);
-          if (targetEl) {
-            var topPos = targetEl.getBoundingClientRect().top + window.scrollY - 90;
-            window.scrollTo({ top: Math.max(0, topPos), behavior: 'smooth' });
-            return;
-          }
-        }
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      }
-
-      function navigateTo(pageId, scrollTargetId, preselectTopic) {
-        if (isTransitioning) return;
-        closeMobileMenu();
-
-        if (preselectTopic) {
-          var topicSelect = document.getElementById('f-topic');
-          if (topicSelect) topicSelect.value = preselectTopic;
-          var thanks = document.getElementById('contact-thanks');
-          var form = document.getElementById('contact-form');
-          if (thanks && form) {
-            thanks.style.display = 'none';
-            form.style.display = 'block';
-          }
-        }
-
-        if (pageId === currentPageId) {
-          updateActiveNav(pageId, scrollTargetId || null);
-          scrollToTarget(scrollTargetId || null);
-          return;
-        }
-
-        isTransitioning = true;
-        curtain.classList.add('is-active');
-
-        setTimeout(function () {
-          pages.forEach(function (p) {
-            p.classList.toggle('is-active', p.id === pageId);
-          });
-          currentPageId = pageId;
-          updateActiveNav(pageId, scrollTargetId || null);
-
-          if (scrollTargetId) {
-            var el = document.getElementById(scrollTargetId);
-            if (el) {
-              window.scrollTo(0, Math.max(0, el.getBoundingClientRect().top + window.scrollY - 90));
-            } else {
-              window.scrollTo(0, 0);
-            }
-          } else {
-            window.scrollTo(0, 0);
-          }
-
-          initReveals();
-
-          setTimeout(function () {
-            curtain.classList.remove('is-active');
-            isTransitioning = false;
-          }, 120);
-        }, 320);
-      }
-
-      // Bind all [data-nav] buttons
-      document.querySelectorAll('[data-nav]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var pageId = btn.getAttribute('data-nav');
-          var scrollId = btn.getAttribute('data-scroll') || null;
-          navigateTo(pageId, scrollId, null);
-        });
-      });
-
-      // Bind service detail -> contact preselect buttons
-      document.querySelectorAll('[data-consult-select]').forEach(function (btn) {
-        btn.addEventListener('click', function () {
-          var topic = btn.getAttribute('data-consult-select');
-          navigateTo('page-contact', null, topic);
-        });
-      });
-
-      // Back to top button
-      document.getElementById('back-to-top').addEventListener('click', function () {
-        window.scrollTo({ top: 0, behavior: 'smooth' });
-      });
-
-      /* -------------------------------------------------------------------
-         4. Mobile Menu
-      ------------------------------------------------------------------- */
       function openMobileMenu() {
         mobileMenu.classList.add('is-open');
         mobileOpenBtn.setAttribute('aria-expanded', 'true');
@@ -2448,74 +1345,72 @@
       }
       mobileOpenBtn.addEventListener('click', openMobileMenu);
       mobileCloseBtn.addEventListener('click', closeMobileMenu);
-
-      /* -------------------------------------------------------------------
-         5. TOP: 5 CREDOS Accordion
-      ------------------------------------------------------------------- */
-      var credoItems = document.querySelectorAll('[data-credo-item]');
-      credoItems.forEach(function (item) {
-        item.addEventListener('click', function () {
-          var wasOpen = item.classList.contains('is-open');
-          credoItems.forEach(function (el) {
-            el.classList.remove('is-open');
-            var lbl = el.querySelector('[data-state-label]');
-            if (lbl) lbl.textContent = 'OPEN';
-          });
-          if (!wasOpen) {
-            item.classList.add('is-open');
-            var lbl = item.querySelector('[data-state-label]');
-            if (lbl) lbl.textContent = 'CLOSE';
-          }
-        });
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') closeMobileMenu();
       });
 
-      /* -------------------------------------------------------------------
-         6. TOP: Services Preview Hover Linked Crossfade
-      ------------------------------------------------------------------- */
-      var serviceRows = document.querySelectorAll('[data-service-idx]');
-      var svgSlides = document.querySelectorAll('[data-slide-idx]');
-      var capTitle = document.getElementById('preview-caption-title');
-      var capText = document.getElementById('preview-caption-text');
+      function updateActiveNav(pageId, scrollTargetId) {
+        document.querySelectorAll('#site-header .nav-link, #site-header .nav-cta').forEach(function (btn) {
+          var targetP = btn.getAttribute('data-nav');
+          var targetS = btn.getAttribute('data-scroll') || null;
+          var isMatch = targetP === pageId && (targetS === scrollTargetId || (!targetS && targetP !== 'page-philosophy'));
+          btn.classList.toggle('is-current', isMatch);
+        });
+      }
 
-      var serviceCaptions = [
-        {
-          title: '01 / CAREER & LIFE PLANNING',
-          text: '転職・独立・副業に向けたキャリア戦略立案と、ライフステージに合わせた資金計画を伴走サポートします。'
-        },
-        {
-          title: '02 / REAL ESTATE CONSULTING',
-          text: 'ライフスタイルに寄り添う賃貸・売買仲介と、初期費用・条件交渉の徹底サポートをご提供します。'
-        },
-        {
-          title: '03 / BEAUTY & SELF-BRANDING',
-          text: '第一印象を高めるメンズ・レディース美容提案と、一人ひとりの肌質・骨格に合わせたケア設計を行います。'
+      function targetTop(id) {
+        var el = id && document.getElementById(id);
+        return el ? Math.max(0, el.getBoundingClientRect().top + window.scrollY - 80) : 0;
+      }
+
+      function navigateTo(pageId, scrollTargetId, preselectTopic) {
+        if (isTransitioning) return;
+        closeMobileMenu();
+
+        if (preselectTopic) {
+          document.getElementById('f-topic').value = preselectTopic;
+          document.getElementById('contact-thanks').style.display = 'none';
+          document.getElementById('contact-form').style.display = 'block';
         }
-      ];
 
-      serviceRows.forEach(function (row) {
-        row.addEventListener('mouseenter', function () {
-          var idx = Number(row.getAttribute('data-service-idx'));
-          serviceRows.forEach(function (r) {
-            r.classList.toggle('is-active', Number(r.getAttribute('data-service-idx')) === idx);
-          });
-          svgSlides.forEach(function (s) {
-            s.classList.toggle('is-active', Number(s.getAttribute('data-slide-idx')) === idx);
-          });
-          if (serviceCaptions[idx]) {
-            capTitle.textContent = serviceCaptions[idx].title;
-            capText.textContent = serviceCaptions[idx].text;
-          }
+        if (pageId === currentPageId) {
+          updateActiveNav(pageId, scrollTargetId || null);
+          window.scrollTo({ top: targetTop(scrollTargetId), behavior: 'smooth' });
+          return;
+        }
+
+        isTransitioning = true;
+        curtain.classList.add('is-active');
+        setTimeout(function () {
+          pages.forEach(function (p) { p.classList.toggle('is-active', p.id === pageId); });
+          currentPageId = pageId;
+          updateActiveNav(pageId, scrollTargetId || null);
+          window.scrollTo(0, targetTop(scrollTargetId));
+          curtain.classList.remove('is-active');
+          isTransitioning = false;
+        }, 180);
+      }
+
+      document.querySelectorAll('[data-nav]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          navigateTo(btn.getAttribute('data-nav'), btn.getAttribute('data-scroll') || null, null);
         });
       });
 
-      /* -------------------------------------------------------------------
-         7. CONTACT: Form Validation & Mock Submission
-      ------------------------------------------------------------------- */
+      document.querySelectorAll('[data-consult-select]').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          navigateTo('page-contact', null, btn.getAttribute('data-consult-select'));
+        });
+      });
+
+      document.getElementById('back-to-top').addEventListener('click', function () {
+        window.scrollTo({ top: 0, behavior: 'smooth' });
+      });
+
       var contactForm = document.getElementById('contact-form');
       var formError = document.getElementById('form-error');
       var contactThanks = document.getElementById('contact-thanks');
       var thanksSummary = document.getElementById('thanks-summary');
-      var contactReset = document.getElementById('contact-reset');
 
       function esc(str) {
         return str.replace(/[&<>"']/g, function (m) {
@@ -2541,17 +1436,17 @@
 
         formError.classList.remove('is-visible');
         thanksSummary.innerHTML =
-          '<p style="margin-bottom:8px;"><span style="color:#C9A96E;">お名前：</span><span style="color:#F4F1EA;">' + esc(name) + '</span></p>' +
-          '<p style="margin-bottom:8px;"><span style="color:#C9A96E;">メールアドレス：</span><span style="color:#F4F1EA;">' + esc(email) + '</span></p>' +
-          '<p style="margin-bottom:8px;"><span style="color:#C9A96E;">ご相談内容：</span><span style="color:#F4F1EA;">' + esc(topic) + '</span></p>' +
-          '<p><span style="color:#C9A96E;">ご希望の相談方法：</span><span style="color:#F4F1EA;">' + esc(method) + '</span></p>';
+          '<p><b>お名前</b>' + esc(name) + '</p>' +
+          '<p><b>メールアドレス</b>' + esc(email) + '</p>' +
+          '<p><b>ご相談内容</b>' + esc(topic) + '</p>' +
+          '<p><b>ご希望の相談方法</b>' + esc(method) + '</p>';
 
         contactForm.style.display = 'none';
         contactThanks.style.display = 'block';
         window.scrollTo({ top: 0, behavior: 'smooth' });
       });
 
-      contactReset.addEventListener('click', function () {
+      document.getElementById('contact-reset').addEventListener('click', function () {
         contactForm.reset();
         contactThanks.style.display = 'none';
         contactForm.style.display = 'block';
